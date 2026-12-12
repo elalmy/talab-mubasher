@@ -1,0 +1,32 @@
+/* Talab Mubasher — Per-block CSS: core/button */
+.wp-block-button__link {
+	min-height: 48px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	transition: background-color 0.2s ease, transform 0.18s ease, box-shadow 0.2s ease;
+}
+
+.wp-block-button__link:hover {
+	transform: translateY(-1px);
+}
+
+.wp-block-button.is-style-cta-pulse .wp-block-button__link {
+	min-height: 54px;
+	padding-inline: 2rem;
+	font-weight: 800;
+	box-shadow: 0 10px 24px -8px color-mix(in srgb, var(--wp--preset--color--primary) 55%, transparent);
+	letter-spacing: 0;
+}
+
+.wp-block-button.is-style-cta-pulse .wp-block-button__link:hover {
+	box-shadow: 0 14px 30px -8px color-mix(in srgb, var(--wp--preset--color--primary) 70%, transparent);
+}
+
+@media (max-width: 600px) {
+	.wp-block-button.is-style-cta-pulse,
+	.wp-block-button.is-style-cta-pulse .wp-block-button__link {
+		width: 100%;
+	}
+}

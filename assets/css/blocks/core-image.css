@@ -1,0 +1,30 @@
+/* Talab Mubasher — Per-block CSS: core/image (CLS-safe product card framing) */
+.wp-block-image.is-style-product-card {
+	overflow: hidden;
+	border-radius: 16px;
+	border: 1px solid var(--wp--preset--color--border);
+	background-color: var(--wp--preset--color--surface);
+	margin: 0;
+}
+
+.wp-block-image.is-style-product-card img {
+	width: 100%;
+	aspect-ratio: 1 / 1;
+	object-fit: cover;
+	display: block;
+	transition: transform 0.35s ease;
+}
+
+.wp-block-image.is-style-product-card:hover img {
+	transform: scale(1.03);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.wp-block-image.is-style-product-card img {
+		transition: none;
+	}
+
+	.wp-block-image.is-style-product-card:hover img {
+		transform: none;
+	}
+}

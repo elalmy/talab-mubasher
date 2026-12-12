@@ -1,0 +1,31 @@
+/* Talab Mubasher — Per-block CSS: core/list (Arabic Benefit Check List) */
+.wp-block-list.is-style-check-list {
+	list-style: none;
+	padding-inline-start: 0;
+	display: grid;
+	gap: 0.7rem;
+}
+
+.wp-block-list.is-style-check-list li {
+	position: relative;
+	padding-inline-start: 2rem;
+	line-height: 1.65;
+}
+
+.wp-block-list.is-style-check-list li::before {
+	content: "✓";
+	position: absolute;
+	inset-inline-start: 0;
+	top: 0.15rem;
+	width: 22px;
+	height: 22px;
+	border-radius: 999px;
+	background-color: var(--wp--preset--color--accent);
+	color: var(--wp--preset--color--primary-dark);
+	font-weight: 800;
+	font-size: 0.8rem;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	line-height: 1;
+}

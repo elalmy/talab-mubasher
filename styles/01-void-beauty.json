@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "تجميل ناعم",
+	"settings": {
+		"color": {
+			"palette": [
+				{ "slug": "base", "name": "الخلفية الأساسية", "color": "#FFFCFB" },
+				{ "slug": "surface", "name": "سطح البطاقات", "color": "#FBF2F0" },
+				{ "slug": "contrast", "name": "النص الأساسي", "color": "#231918" },
+				{ "slug": "muted", "name": "النص الثانوي", "color": "#634F4D" },
+				{ "slug": "border", "name": "الحدود والفواصل", "color": "#EEDBD7" },
+				{ "slug": "primary", "name": "اللون الأساسي (الطلب)", "color": "#9E4753" },
+				{ "slug": "primary-dark", "name": "اللون الأساسي عند التمرير", "color": "#7B333D" },
+				{ "slug": "accent", "name": "لون التمييز الناعم", "color": "#F7E5E7" },
+				{ "slug": "sale", "name": "لون الخصم والتوفير", "color": "#B91C1C" }
+			]
+		}
+	}
+}

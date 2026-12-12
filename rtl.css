@@ -1,0 +1,21 @@
+/*
+ * Talab Mubasher — RTL Stylesheet
+ * Logical CSS properties handle core spacing & borders; this file handles explicit RTL overrides.
+ */
+
+body {
+	direction: rtl;
+	unicode-bidi: embed;
+}
+
+/* WooCommerce RTL badge & star rating positioning */
+.woocommerce span.onsale,
+.wc-block-grid__product-onsale,
+.wc-block-components-product-sale-badge {
+	right: 12px;
+	left: auto;
+}
+
+.woocommerce .star-rating {
+	direction: ltr;
+}

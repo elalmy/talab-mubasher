@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "ترابي دافئ (عطور وديكور)",
+	"settings": {
+		"color": {
+			"palette": [
+				{ "slug": "base", "name": "الخلفية الأساسية", "color": "#FCFBF8" },
+				{ "slug": "surface", "name": "سطح البطاقات", "color": "#F4EFE7" },
+				{ "slug": "contrast", "name": "النص الأساسي", "color": "#1E1914" },
+				{ "slug": "muted", "name": "النص الثانوي", "color": "#5B5147" },
+				{ "slug": "border", "name": "الحدود والفواصل", "color": "#E5DCCF" },
+				{ "slug": "primary", "name": "اللون الأساسي (الطلب)", "color": "#7C4D2B" },
+				{ "slug": "primary-dark", "name": "اللون الأساسي عند التمرير", "color": "#5C371C" },
+				{ "slug": "accent", "name": "لون التمييز الناعم", "color": "#F2E7DC" },
+				{ "slug": "sale", "name": "لون الخصم والتوفير", "color": "#B91C1C" }
+			]
+		}
+	}
+}

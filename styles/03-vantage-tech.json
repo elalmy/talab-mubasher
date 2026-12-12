@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "تقني أزرق (إلكترونيات)",
+	"settings": {
+		"color": {
+			"palette": [
+				{ "slug": "base", "name": "الخلفية الأساسية", "color": "#FFFFFF" },
+				{ "slug": "surface", "name": "سطح البطاقات", "color": "#F4F7FB" },
+				{ "slug": "contrast", "name": "النص الأساسي", "color": "#0F172A" },
+				{ "slug": "muted", "name": "النص الثانوي", "color": "#475569" },
+				{ "slug": "border", "name": "الحدود والفواصل", "color": "#DCE4EE" },
+				{ "slug": "primary", "name": "اللون الأساسي (الطلب)", "color": "#1D4ED8" },
+				{ "slug": "primary-dark", "name": "اللون الأساسي عند التمرير", "color": "#1E3A8A" },
+				{ "slug": "accent", "name": "لون التمييز الناعم", "color": "#EFF6FF" },
+				{ "slug": "sale", "name": "لون الخصم والتوفير", "color": "#C81E1E" }
+			]
+		}
+	}
+}

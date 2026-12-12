@@ -1,0 +1,1015 @@
+# Copyright (C) 2026 Ahmed Abdelhamed
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Talab Mubasher 1.0.0\n"
+"Report-Msgid-Bugs-To: https://ahmed-abdelhamed.com/talab-mubasher/\n"
+"POT-Creation-Date: 2026-11-21T17:55:00+02:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: talab-mubasher\n"
+
+#: patterns/announcement-bar.php
+msgid "خصم خاص على باقة القطعتين لفترة محدودة"
+msgstr ""
+
+#: patterns/announcement-bar.php
+msgid "شحن مجاني للباقات الموفّرة"
+msgstr ""
+
+#: patterns/announcement-bar.php
+msgid "توصيل خلال 24 إلى 72 ساعة"
+msgstr ""
+
+#: patterns/before-after-comparison.php
+msgid "لماذا يختار العملاء الطلب من متجرنا؟"
+msgstr ""
+
+#: patterns/before-after-comparison.php
+msgid "تجربة شراء واضحة"
+msgstr ""
+
+#: patterns/before-after-comparison.php
+msgid "عند الطلب المباشر من متجرنا"
+msgstr ""
+
+#: patterns/before-after-comparison.php
+msgid "بيانات ومواصفات واضحة ومطبوعة بالكامل على العبوة."
+msgstr ""
+
+#: patterns/before-after-comparison.php
+msgid "معاينة الطلب ومطابقة التغليف قبل سداد القيمة للمندوب."
+msgstr ""
+
+#: patterns/before-after-comparison.php
+msgid "سياسة استبدال واسترجاع مكتوبة وواضحة مع فاتورة الطلب."
+msgstr ""
+
+#: patterns/before-after-comparison.php
+msgid "متابعة للشحنة وخدمة عملاء متاحة بعد الاستلام."
+msgstr ""
+
+#: patterns/before-after-comparison.php
+msgid "الشراء العشوائي"
+msgstr ""
+
+#: patterns/before-after-comparison.php
+msgid "الطلب بدون ضمان أو معاينة"
+msgstr ""
+
+#: patterns/before-after-comparison.php
+msgid "مواصفات غير مكتملة أو جودة غير مطابقة للصور المعروضة."
+msgstr ""
+
+#: patterns/before-after-comparison.php
+msgid "شحنات مغلقة دون إتاحة التأكّد منها قبل التسليم."
+msgstr ""
+
+#: patterns/before-after-comparison.php
+msgid "غياب عنوان تواصل واضح أو سياسة استبدال مكتوبة."
+msgstr ""
+
+#: patterns/before-after-comparison.php
+msgid "صعوبة التواصل أو المتابعة بعد استلام الشحنة."
+msgstr ""
+
+#: patterns/cod-order-box.php
+msgid "الخطوة الأخيرة · الدفع عند الاستلام"
+msgstr ""
+
+#: patterns/cod-order-box.php
+msgid "أكمل بياناتك الآن لتأكيد الطلب"
+msgstr ""
+
+#: patterns/cod-order-box.php
+msgid "انتقل مباشرة إلى صفحة إتمام الطلب، أو أدرج نموذج الدفع عند الاستلام المفضّل لديك داخل هذا القسم من محرر الموقع."
+msgstr ""
+
+#: patterns/cod-order-box.php
+msgid "الانتقال لإتمام الطلب الآن"
+msgstr ""
+
+#: patterns/cod-order-box.php
+msgid "تصفّح جميع المنتجات"
+msgstr ""
+
+#: patterns/cod-order-box.php
+msgid "تُستخدم بياناتك فقط لتأكيد الشحنة والتوصيل، ولا توجد أي رسوم إضافية مخفية."
+msgstr ""
+
+#: patterns/cta-final-banner.php
+msgid "احجز باقتك اليوم وادفع وقت الاستلام"
+msgstr ""
+
+#: patterns/cta-final-banner.php
+msgid "توصيل سريع لكل المحافظات · شحن مجاني على باقة العبوتين · استبدال خلال 14 يومًا."
+msgstr ""
+
+#: patterns/cta-final-banner.php
+msgid "أكمل طلبك الآن"
+msgstr ""
+
+#: patterns/faq-cod.php
+msgid "الأسئلة الشائعة قبل الطلب"
+msgstr ""
+
+#: patterns/faq-cod.php
+msgid "هل يمكنني مراجعة الشحنة قبل الدفع للمندوب؟"
+msgstr ""
+
+#: patterns/faq-cod.php
+msgid "نعم، يحق لك فتح الطرد والتأكّد من مطابقة المنتج والكمية أمام مندوب التوصيل قبل دفع المبلغ."
+msgstr ""
+
+#: patterns/faq-cod.php
+msgid "كم تستغرق مدة التوصيل؟"
+msgstr ""
+
+#: patterns/faq-cod.php
+msgid "يصل الطلب داخل المدن الرئيسية خلال 24 إلى 48 ساعة عمل، ولباقي المحافظات خلال يومين إلى أربعة أيام عمل بعد التأكيد الهاتفي."
+msgstr ""
+
+#: patterns/faq-cod.php
+msgid "هل أحتاج إلى بطاقة بنكية لإتمام الطلب؟"
+msgstr ""
+
+#: patterns/faq-cod.php
+msgid "لا. يكفي إدخال الاسم ورقم الهاتف والعنوان، وسيتصل بك فريقنا لتأكيد الموعد ثم تدفع نقدًا وقت الاستلام."
+msgstr ""
+
+#: patterns/faq-cod.php
+msgid "كيف أطلب الاستبدال أو الاسترجاع عند الحاجة؟"
+msgstr ""
+
+#: patterns/faq-cod.php
+msgid "يتاح الاستبدال والاسترجاع خلال 14 يومًا من الاستلام في حال وجود عيب صناعة أو اختلاف في المواصفات عبر التواصل برقم الطلب."
+msgstr ""
+
+#: patterns/featured-products-grid.php
+msgid "منتجات أخرى متاحة في المتجر"
+msgstr ""
+
+#: patterns/featured-products-grid.php
+msgid "تشكيلة جاهزة للشحن السريع مع الدفع عند الاستلام."
+msgstr ""
+
+#: patterns/featured-products-grid.php
+msgid "سماعة رأس لاسلكية بعزل ضوضاء باللون الأسود المطفي"
+msgstr ""
+
+#: patterns/featured-products-grid.php
+msgid "خصم 22%"
+msgstr ""
+
+#: patterns/featured-products-grid.php
+msgid "سماعة رأس لاسلكية بعزل ضوضاء نشط"
+msgstr ""
+
+#: patterns/featured-products-grid.php patterns/page-landing-electronics.php
+msgid "1,450 ج.م"
+msgstr ""
+
+#: patterns/featured-products-grid.php patterns/page-landing-electronics.php
+msgid "1,850 ج.م"
+msgstr ""
+
+#: patterns/featured-products-grid.php patterns/hidden-header-landing.php functions.php
+msgid "اطلب الآن"
+msgstr ""
+
+#: patterns/featured-products-grid.php
+msgid "زجاجة عطر عنبر وأخشاب مركّز بغطاء خشبي"
+msgstr ""
+
+#: patterns/featured-products-grid.php
+msgid "خصم 25%"
+msgstr ""
+
+#: patterns/featured-products-grid.php
+msgid "عطر عنبر وأخشاب مركّز 100 مل"
+msgstr ""
+
+#: patterns/featured-products-grid.php
+msgid "750 ج.م"
+msgstr ""
+
+#: patterns/featured-products-grid.php
+msgid "1,000 ج.م"
+msgstr ""
+
+#: patterns/featured-products-grid.php
+msgid "طقم هودي قطن ثقيل رمادي داكن مع حقيبة جلدية بنّية"
+msgstr ""
+
+#: patterns/featured-products-grid.php
+msgid "خصم 20%"
+msgstr ""
+
+#: patterns/featured-products-grid.php
+msgid "طقم هودي قطن ثقيل وحقيبة جلدية"
+msgstr ""
+
+#: patterns/featured-products-grid.php
+msgid "920 ج.م"
+msgstr ""
+
+#: patterns/featured-products-grid.php
+msgid "1,150 ج.م"
+msgstr ""
+
+#: patterns/hero-single-product.php
+msgid "الأكثر طلبًا هذا الشهر · الدفع عند الاستلام"
+msgstr ""
+
+#: patterns/hero-single-product.php
+msgid "سيروم الترطيب اليومي بتركيبة نباتية خفيفة"
+msgstr ""
+
+#: patterns/hero-single-product.php
+msgid "تمتصّه البشرة خلال ثوانٍ دون أثر دهني. يمنح ترطيبًا ثابتًا طوال اليوم ويناسب البشرة العادية والمختلطة والحساسة."
+msgstr ""
+
+#: patterns/hero-single-product.php patterns/quantity-bundles.php
+msgid "490 ج.م"
+msgstr ""
+
+#: patterns/hero-single-product.php
+msgid "690 ج.م"
+msgstr ""
+
+#: patterns/hero-single-product.php
+msgid "وفّر 200 ج.م (29%)"
+msgstr ""
+
+#: patterns/hero-single-product.php
+msgid "خالٍ من العطور والبارابين ومختبر على البشرة الحساسة."
+msgstr ""
+
+#: patterns/hero-single-product.php
+msgid "عبوة زجاجية 50 مل تكفي من 6 إلى 8 أسابيع من الاستخدام اليومي."
+msgstr ""
+
+#: patterns/hero-single-product.php
+msgid "متاح بباقات توفير مع شحن مجاني عند طلب قطعتين أو أكثر."
+msgstr ""
+
+#: patterns/hero-single-product.php
+msgid "اطلب الآن والدفع عند الاستلام"
+msgstr ""
+
+#: patterns/hero-single-product.php
+msgid "عرض باقات التوفير"
+msgstr ""
+
+#: patterns/hero-single-product.php
+msgid "عبوة سيروم الترطيب اليومي بغطاء ذهبي مع العلبة الكرتونية"
+msgstr ""
+
+#: patterns/hidden-404.php
+msgid "الصفحة المطلوبة غير موجودة"
+msgstr ""
+
+#: patterns/hidden-404.php
+msgid "ربما تم تغيير رابط المنتج أو الصفحة. يمكنك البحث عمّا تريده أدناه أو العودة إلى الرئيسية."
+msgstr ""
+
+#: patterns/hidden-404.php patterns/hidden-search-box.php
+msgid "ابحث في المتجر"
+msgstr ""
+
+#: patterns/hidden-404.php
+msgid "اكتب اسم المنتج أو المقال..."
+msgstr ""
+
+#: patterns/hidden-404.php patterns/hidden-search-box.php
+msgid "بحث"
+msgstr ""
+
+#: patterns/hidden-404.php
+msgid "العودة إلى الصفحة الرئيسية"
+msgstr ""
+
+#: patterns/hidden-blog-heading.php
+msgid "المدونة والأدلة"
+msgstr ""
+
+#: patterns/hidden-blog-heading.php
+msgid "مقالات وتجارب عملية تساعدك على اختيار المنتج الأنسب والاستفادة منه بأفضل شكل."
+msgstr ""
+
+#: patterns/hidden-footer-minimal.php
+msgid "سياسة الشحن · سياسة الاسترجاع · الدفع عند الاستلام · الخصوصية"
+msgstr ""
+
+#: patterns/hidden-footer-store.php
+msgid "متجر عربي لتوصيل المنتجات مباشرة إلى باب البيت مع خيار الدفع عند الاستلام."
+msgstr ""
+
+#: patterns/hidden-footer-store.php
+msgid "روابط سريعة"
+msgstr ""
+
+#: patterns/hidden-footer-store.php
+msgid "الباقات والعروض"
+msgstr ""
+
+#: patterns/hidden-footer-store.php
+msgid "المنتجات المتاحة"
+msgstr ""
+
+#: patterns/hidden-footer-store.php
+msgid "آراء العملاء"
+msgstr ""
+
+#: patterns/hidden-footer-store.php
+msgid "الأسئلة الشائعة"
+msgstr ""
+
+#: patterns/hidden-footer-store.php
+msgid "السياسات"
+msgstr ""
+
+#: patterns/hidden-footer-store.php
+msgid "سياسة الشحن والتوصيل"
+msgstr ""
+
+#: patterns/hidden-footer-store.php
+msgid "سياسة الاستبدال والاسترجاع"
+msgstr ""
+
+#: patterns/hidden-footer-store.php
+msgid "سياسة الدفع عند الاستلام"
+msgstr ""
+
+#: patterns/hidden-footer-store.php
+msgid "سياسة الخصوصية"
+msgstr ""
+
+#: patterns/hidden-footer-store.php
+msgid "خدمة العملاء"
+msgstr ""
+
+#: patterns/hidden-footer-store.php
+msgid "تواصل معنا خلال ساعات العمل الرسمية لتأكيد الطلبات والاستفسارات."
+msgstr ""
+
+#: patterns/hidden-footer-store.php
+msgid "الدفع عند الاستلام · شحن لجميع المحافظات"
+msgstr ""
+
+#: patterns/hidden-footer-store.php
+msgid "· جميع الحقوق محفوظة."
+msgstr ""
+
+#: patterns/hidden-footer-store.php
+msgid "مصمّم بقالب طلب مباشر"
+msgstr ""
+
+#: patterns/hidden-header-checkout.php
+msgid "إتمام الطلب المباشر · الدفع عند الاستلام"
+msgstr ""
+
+#: patterns/hidden-header-landing.php
+msgid "عرض لفترة محدودة مع الدفع عند الاستلام والشحن السريع"
+msgstr ""
+
+#: patterns/hidden-header-store.php
+msgid "الدفع عند الاستلام في جميع المحافظات"
+msgstr ""
+
+#: patterns/hidden-header-store.php
+msgid "شحن مجاني عند طلب قطعتين أو أكثر"
+msgstr ""
+
+#: patterns/hidden-header-store.php
+msgid "استبدال واسترجاع خلال 14 يومًا"
+msgstr ""
+
+#: patterns/hidden-header-store.php
+msgid "تصفّح العروض"
+msgstr ""
+
+#: patterns/hidden-no-results.php
+msgid "لم نجد نتائج مطابقة لبحثك. جرّب كلمات بحث أخرى أو تصفّح أحدث العروض."
+msgstr ""
+
+#: patterns/hidden-search-box.php
+msgid "ابحث عن منتج أو مقال..."
+msgstr ""
+
+#: patterns/page-advertorial-presell.php
+msgid "تقرير وتجربة عملية · قراءة في 3 دقائق"
+msgstr ""
+
+#: patterns/page-advertorial-presell.php
+msgid "لماذا لا تمنح بعض منتجات الترطيب النتيجة المتوقّعة، وما البديل العملي اليوم؟"
+msgstr ""
+
+#: patterns/page-advertorial-presell.php
+msgid "مراجعة مختصرة لسبب تكرّر الجفاف رغم استخدام أكثر من منتج، وكيف يساعد تبسيط الروتين اليومي على الوصول لنتيجة أفضل بتكلفة أقل."
+msgstr ""
+
+#: patterns/page-advertorial-presell.php
+msgid "عبوة السيروم النباتي للترطيب اليومي"
+msgstr ""
+
+#: patterns/page-advertorial-presell.php
+msgid "1. أين تبدأ المشكلة فعليًا؟"
+msgstr ""
+
+#: patterns/page-advertorial-presell.php
+msgid "يشتري كثير من الناس منتجات متعدّدة كل شهر بحثًا عن حل سريع، لكن السبب غالبًا يكون الاعتماد على تركيبات ثقيلة أو عطور مضافة تُجهد البشرة مع الاستخدام اليومي."
+msgstr ""
+
+#: patterns/page-advertorial-presell.php
+msgid "«ظهر الفرق الحقيقي عندما توقفت عن التنقّل بين أربعة منتجات والتزمت بخطوة واحدة واضحة صباحًا ومساءً.»"
+msgstr ""
+
+#: patterns/page-advertorial-presell.php
+msgid "2. ثلاث نقاط تميّز البديل المقترح"
+msgstr ""
+
+#: patterns/page-advertorial-presell.php
+msgid "تركيبة مركّزة وسريعة الامتصاص لا تستغرق أكثر من دقيقة يوميًا."
+msgstr ""
+
+#: patterns/page-advertorial-presell.php
+msgid "مكوّنات معلنة بالكامل وخالية من العطور والبارابين."
+msgstr ""
+
+#: patterns/page-advertorial-presell.php
+msgid "متاح بالدفع عند الاستلام مع خيار مراجعة الشحنة قبل السداد."
+msgstr ""
+
+#: patterns/page-advertorial-presell.php
+msgid "العرض الحالي متاح لفترة محدودة"
+msgstr ""
+
+#: patterns/page-advertorial-presell.php
+msgid "اطّلع على تفاصيل الباقات والخصم الحالي، واطلب مباشرة بالدفع عند الاستلام."
+msgstr ""
+
+#: patterns/page-advertorial-presell.php
+msgid "انتقل إلى صفحة العرض والطلب المباشر"
+msgstr ""
+
+#: patterns/page-landing-electronics.php
+msgid "ضمان استبدال 12 شهرًا · شحن سريع"
+msgstr ""
+
+#: patterns/page-landing-electronics.php
+msgid "سماعة رأس لاسلكية بعزل ضوضاء نشط وبطارية 40 ساعة"
+msgstr ""
+
+#: patterns/page-landing-electronics.php
+msgid "صوت واضح للمكالمات والعمل اليومي، شحن سريع بمنفذ USB-C، ووسائد أذن مريحة للاستخدام الطويل."
+msgstr ""
+
+#: patterns/page-landing-electronics.php
+msgid "وفّر 400 ج.م"
+msgstr ""
+
+#: patterns/page-landing-electronics.php
+msgid "اطلبها الآن والدفع عند الاستلام"
+msgstr ""
+
+#: patterns/page-landing-electronics.php
+msgid "سماعة رأس لاسلكية بعزل ضوضاء باللون الأسود"
+msgstr ""
+
+#: patterns/page-landing-electronics.php
+msgid "المواصفات الفنية الكاملة"
+msgstr ""
+
+#: patterns/page-landing-electronics.php
+msgid "الاتصال"
+msgstr ""
+
+#: patterns/page-landing-electronics.php
+msgid "Bluetooth 5.3 + منفذ AUX سلكي"
+msgstr ""
+
+#: patterns/page-landing-electronics.php
+msgid "عمر البطارية"
+msgstr ""
+
+#: patterns/page-landing-electronics.php
+msgid "حتى 40 ساعة تشغيل متواصل"
+msgstr ""
+
+#: patterns/page-landing-electronics.php
+msgid "الشحن السريع"
+msgstr ""
+
+#: patterns/page-landing-electronics.php
+msgid "10 دقائق شحن تعطي 4 ساعات استخدام (USB-C)"
+msgstr ""
+
+#: patterns/page-landing-electronics.php
+msgid "محتويات العلبة"
+msgstr ""
+
+#: patterns/page-landing-electronics.php
+msgid "السماعة + كابل شحن + كابل صوت + جراب حماية"
+msgstr ""
+
+#: patterns/page-landing-fashion.php
+msgid "قطن طبيعي 100% · استبدال مقاس مجاني"
+msgstr ""
+
+#: patterns/page-landing-fashion.php
+msgid "هودي قطن ثقيل بقَصّة مريحة ومقاسات من M إلى 3XL"
+msgstr ""
+
+#: patterns/page-landing-fashion.php
+msgid "قطن ميلتون ثقيل لا يتنسّل ولا يتغيّر لونه مع الغسيل المتكرر، مع خياطة متينة تناسب الاستخدام اليومي."
+msgstr ""
+
+#: patterns/page-landing-fashion.php
+msgid "650 ج.م"
+msgstr ""
+
+#: patterns/page-landing-fashion.php patterns/quantity-bundles.php
+msgid "850 ج.م"
+msgstr ""
+
+#: patterns/page-landing-fashion.php
+msgid "وفّر 200 ج.م"
+msgstr ""
+
+#: patterns/page-landing-fashion.php
+msgid "اختر مقاسك واطلب الآن"
+msgstr ""
+
+#: patterns/page-landing-fashion.php
+msgid "هودي قطن ثقيل وحقيبة جلدية أنيقة"
+msgstr ""
+
+#: patterns/page-landing-fashion.php
+msgid "دليل المقاسات حسب الوزن"
+msgstr ""
+
+#: patterns/page-landing-fashion.php
+msgid "المقاس"
+msgstr ""
+
+#: patterns/page-landing-fashion.php
+msgid "الوزن المناسب"
+msgstr ""
+
+#: patterns/page-landing-fashion.php
+msgid "العرض (سم)"
+msgstr ""
+
+#: patterns/page-landing-fashion.php
+msgid "الطول (سم)"
+msgstr ""
+
+#: patterns/page-landing-fashion.php
+msgid "55 إلى 68 كجم"
+msgstr ""
+
+#: patterns/page-landing-fashion.php
+msgid "68 إلى 80 كجم"
+msgstr ""
+
+#: patterns/page-landing-fashion.php
+msgid "80 إلى 92 كجم"
+msgstr ""
+
+#: patterns/page-landing-fashion.php
+msgid "92 إلى 105 كجم"
+msgstr ""
+
+#: patterns/page-landing-fashion.php
+msgid "105 إلى 118 كجم"
+msgstr ""
+
+#: patterns/product-benefits.php
+msgid "لماذا يختار العملاء هذا السيروم؟"
+msgstr ""
+
+#: patterns/product-benefits.php
+msgid "أربع تفاصيل عملية تميّز التركيبة وطريقة الاستخدام اليومي."
+msgstr ""
+
+#: patterns/product-benefits.php
+msgid "قوام خفيف وسريع الامتصاص"
+msgstr ""
+
+#: patterns/product-benefits.php
+msgid "يمتصّ خلال أقل من دقيقة ولا يترك طبقة لامعة، فيسهل استخدامه صباحًا قبل الخروج أو تحت واقي الشمس."
+msgstr ""
+
+#: patterns/product-benefits.php
+msgid "مكوّنات واضحة وموثّقة"
+msgstr ""
+
+#: patterns/product-benefits.php
+msgid "يجمع بين الهيالورونيك وخلاصة الشاي الأخضر والبانثينول بنسبة متوازنة ومكتوبة بالكامل على العبوة."
+msgstr ""
+
+#: patterns/product-benefits.php
+msgid "سعر مباشر وباقات أوفر"
+msgstr ""
+
+#: patterns/product-benefits.php
+msgid "تشتري من المتجر مباشرة بسعر أقل من الصيدليات، مع خصم إضافي وشحن مجاني على باقتي القطعتين والثلاث قطع."
+msgstr ""
+
+#: patterns/product-benefits.php
+msgid "تغليف محكم وتأكيد قبل الشحن"
+msgstr ""
+
+#: patterns/product-benefits.php
+msgid "تصل العبوة داخل تغليف واقٍ من الصدمات، ويتصل بك فريقنا لتأكيد العنوان قبل تسليمها لشركة الشحن."
+msgstr ""
+
+#: patterns/quantity-bundles.php
+msgid "باقات التوفير على سيروم الترطيب اليومي"
+msgstr ""
+
+#: patterns/quantity-bundles.php
+msgid "اختر الكمية المناسبة لاستخدامك، مع خصم أعلى وشحن مجاني على باقتي القطعتين والثلاث قطع."
+msgstr ""
+
+#: patterns/quantity-bundles.php
+msgid "للتجربة"
+msgstr ""
+
+#: patterns/quantity-bundles.php
+msgid "عبوة واحدة"
+msgstr ""
+
+#: patterns/quantity-bundles.php
+msgid "بدلاً من 690 ج.م"
+msgstr ""
+
+#: patterns/quantity-bundles.php
+msgid "توفير 200 ج.م عن السعر المعتاد"
+msgstr ""
+
+#: patterns/quantity-bundles.php
+msgid "تكفي حتى شهرين من الاستخدام اليومي"
+msgstr ""
+
+#: patterns/quantity-bundles.php
+msgid "اطلب عبوة واحدة"
+msgstr ""
+
+#: patterns/quantity-bundles.php
+msgid "الأكثر طلبًا · شحن مجاني"
+msgstr ""
+
+#: patterns/quantity-bundles.php
+msgid "باقة العبوتين"
+msgstr ""
+
+#: patterns/quantity-bundles.php
+msgid "بدلاً من 1,380 ج.م (425 ج.م للعبوة)"
+msgstr ""
+
+#: patterns/quantity-bundles.php
+msgid "توفير 530 ج.م مع شحن مجاني كامل"
+msgstr ""
+
+#: patterns/quantity-bundles.php
+msgid "أولوية في تجهيز الطلب وخروجه للشحن"
+msgstr ""
+
+#: patterns/quantity-bundles.php
+msgid "تكفي أربعة أشهر كاملة"
+msgstr ""
+
+#: patterns/quantity-bundles.php
+msgid "اطلب باقة العبوتين الآن"
+msgstr ""
+
+#: patterns/quantity-bundles.php
+msgid "أفضل سعر للعبوة"
+msgstr ""
+
+#: patterns/quantity-bundles.php
+msgid "باقة العائلة (3 عبوات)"
+msgstr ""
+
+#: patterns/quantity-bundles.php
+msgid "1,170 ج.م"
+msgstr ""
+
+#: patterns/quantity-bundles.php
+msgid "بدلاً من 2,070 ج.م (390 ج.م للعبوة)"
+msgstr ""
+
+#: patterns/quantity-bundles.php
+msgid "توفير 900 ج.م مع شحن مجاني سريع"
+msgstr ""
+
+#: patterns/quantity-bundles.php
+msgid "مناسبة للمشاركة العائلية أو الاستخدام الممتد"
+msgstr ""
+
+#: patterns/quantity-bundles.php
+msgid "اطلب 3 عبوات الآن"
+msgstr ""
+
+#: patterns/store-policies.php
+msgid "أولًا: سياسة الشحن والتوصيل"
+msgstr ""
+
+#: patterns/store-policies.php
+msgid "يتم تجهيز الطلب وتأكيده هاتفيًا خلال ساعات العمل الرسمية في نفس اليوم أو اليوم التالي كحد أقصى."
+msgstr ""
+
+#: patterns/store-policies.php
+msgid "مدة التوصيل داخل المدن الرئيسية من 24 إلى 48 ساعة عمل، ولباقي المحافظات من 2 إلى 4 أيام عمل."
+msgstr ""
+
+#: patterns/store-policies.php
+msgid "تكلفة الشحن تظهر بوضوح قبل تأكيد الطلب، وتُعفى الباقات الموفّرة من مصاريف الشحن وفق العرض الساري."
+msgstr ""
+
+#: patterns/store-policies.php
+msgid "ثانيًا: سياسة الدفع عند الاستلام والمعاينة"
+msgstr ""
+
+#: patterns/store-policies.php
+msgid "يتيح المتجر خدمة الدفع نقدًا عند الاستلام دون أي رسوم إضافية مخفية. يحق للعميل معاينة الشحنة أمام المندوب للتأكّد من مطابقة المنتج والكمية وسلامة التغليف قبل السداد."
+msgstr ""
+
+#: patterns/store-policies.php
+msgid "ثالثًا: سياسة الاستبدال والاسترجاع"
+msgstr ""
+
+#: patterns/store-policies.php
+msgid "يحق للعميل طلب الاستبدال أو الاسترجاع خلال 14 يومًا من تاريخ الاستلام بشرط وجود المنتج في حالته الأصلية وعبوته."
+msgstr ""
+
+#: patterns/store-policies.php
+msgid "في حال وجود عيب صناعة أو خطأ في التجهيز، يتحمّل المتجر كامل مصاريف الشحن والاستبدال."
+msgstr ""
+
+#: patterns/store-policies.php
+msgid "لفتح طلب استبدال أو استرجاع، تواصل مع خدمة العملاء برقم الطلب ورقم الهاتف المسجّل."
+msgstr ""
+
+#: patterns/thank-you-cod.php
+msgid "✓ تم تسجيل طلبك بنجاح"
+msgstr ""
+
+#: patterns/thank-you-cod.php
+msgid "شكرًا لك، طلبك الآن قيد المراجعة"
+msgstr ""
+
+#: patterns/thank-you-cod.php
+msgid "يرجى إبقاء هاتفك متاحًا خلال الساعات القادمة؛ سيتواصل معك فريق التأكيد لتحديد موعد الاستلام المناسب لك."
+msgstr ""
+
+#: patterns/thank-you-cod.php
+msgid "1. مكالمة التأكيد"
+msgstr ""
+
+#: patterns/thank-you-cod.php
+msgid "نتصل بك لمراجعة العنوان والكمية وتفادي أي تأخير في التوصيل."
+msgstr ""
+
+#: patterns/thank-you-cod.php
+msgid "2. التغليف والشحن"
+msgstr ""
+
+#: patterns/thank-you-cod.php
+msgid "نجهّز الشحنة ونسلّمها لشركة التوصيل، وتصلك رسالة بوقت الوصول."
+msgstr ""
+
+#: patterns/thank-you-cod.php
+msgid "3. الاستلام والدفع"
+msgstr ""
+
+#: patterns/thank-you-cod.php
+msgid "تراجع الطلب أمام المندوب وتسدّد قيمته نقدًا عند التسليم."
+msgstr ""
+
+#: patterns/trust-badges-bar.php
+msgid "الدفع عند الاستلام"
+msgstr ""
+
+#: patterns/trust-badges-bar.php
+msgid "نقدًا وقت تسليم الشحنة"
+msgstr ""
+
+#: patterns/trust-badges-bar.php
+msgid "معاينة قبل الاستلام"
+msgstr ""
+
+#: patterns/trust-badges-bar.php
+msgid "راجع الطلب أمام المندوب"
+msgstr ""
+
+#: patterns/trust-badges-bar.php
+msgid "شحن سريع لباب البيت"
+msgstr ""
+
+#: patterns/trust-badges-bar.php
+msgid "خلال 24 إلى 72 ساعة عمل"
+msgstr ""
+
+#: patterns/trust-badges-bar.php
+msgid "استبدال واسترجاع مرن"
+msgstr ""
+
+#: patterns/trust-badges-bar.php
+msgid "بشروط واضحة ومكتوبة"
+msgstr ""
+
+#: patterns/whatsapp-reviews.php
+msgid "تجارب العملاء بعد الاستلام"
+msgstr ""
+
+#: patterns/whatsapp-reviews.php
+msgid "آراء عملاء بعد استلام الطلب"
+msgstr ""
+
+#: patterns/whatsapp-reviews.php
+msgid "نماذج عرض لآراء العملاء بعد التجربة — استبدلها بتقييمات ورسائل عملائك الفعلية قبل النشر."
+msgstr ""
+
+#: patterns/whatsapp-reviews.php
+msgid "تقييم 5 من 5 نجوم"
+msgstr ""
+
+#: patterns/whatsapp-reviews.php
+msgid "«وصلني الطلب خلال يومين والتغليف كان محكمًا جدًا. القوام خفيف ولا يترك لمعانًا، لذلك طلبت باقة العبوتين.»"
+msgstr ""
+
+#: patterns/whatsapp-reviews.php
+msgid "[اسم العميلة · المدينة]"
+msgstr ""
+
+#: patterns/whatsapp-reviews.php
+msgid "مثال رأي عميل"
+msgstr ""
+
+#: patterns/whatsapp-reviews.php
+msgid "«أفضل ما في التجربة هو الالتزام بموعد الاتصال والتسليم، واستلمت الشحنة بنفس المواصفات المذكورة في الصفحة.»"
+msgstr ""
+
+#: patterns/whatsapp-reviews.php
+msgid "[اسم العميل · المدينة]"
+msgstr ""
+
+#: patterns/whatsapp-reviews.php
+msgid "«بدأت بعبوة واحدة للتجربة، وبعد أسبوعين طلبت باقة الثلاث عبوات للعائلة. المتابعة واضحة وجودة المنتج ثابتة.»"
+msgstr ""
+
+#: functions.php
+msgid "سياسات الشحن والاستبدال"
+msgstr ""
+
+#: functions.php
+msgid "عرض السيروم اليومي"
+msgstr ""
+
+#: functions.php
+msgid "إيقاف حركة شريط الإعلانات"
+msgstr ""
+
+#: functions.php
+msgid "تشغيل حركة شريط الإعلانات"
+msgstr ""
+
+#: functions.php
+msgid "زر طلب بارز"
+msgstr ""
+
+#: functions.php
+msgid "شريط إعلانات متحرك"
+msgstr ""
+
+#: functions.php
+msgid "بطاقة باقة مميزة"
+msgstr ""
+
+#: functions.php
+msgid "بطاقة رأي عميل"
+msgstr ""
+
+#: functions.php
+msgid "شارة خصم"
+msgstr ""
+
+#: functions.php
+msgid "شارة تمييز ناعمة"
+msgstr ""
+
+#: functions.php
+msgid "سعر قديم مشطوب"
+msgstr ""
+
+#: functions.php
+msgid "قائمة مميزات بعلامة صح"
+msgstr ""
+
+#: functions.php
+msgid "إطار منتج منسّق"
+msgstr ""
+
+#: functions.php
+msgid "طلب مباشر: صفحات هبوط كاملة"
+msgstr ""
+
+#: functions.php
+msgid "قوالب صفحات هبوط كاملة لمنتج واحد جاهزة للتعديل بضغطة واحدة."
+msgstr ""
+
+#: functions.php
+msgid "طلب مباشر: أقسام التحويل والبيع"
+msgstr ""
+
+#: functions.php
+msgid "أقسام جاهزة لزيادة المبيعات: باقات الكميات، شارات الثقة، آراء العملاء، والأسئلة الشائعة."
+msgstr ""
+
+#: functions.php
+msgid "طلب مباشر: المتجر والسياسات"
+msgstr ""
+
+#: functions.php
+msgid "أقسام المتجر، شريط الإعلانات، صفحة تأكيد الطلب، وصفحات السياسات."
+msgstr ""
+
+#: inc/admin-guide.php
+msgid "دليل قالب طلب مباشر"
+msgstr ""
+
+#: inc/admin-guide.php
+msgid "طلب مباشر"
+msgstr ""
+
+#: inc/admin-guide.php
+msgid "دليل البدء السريع لقالب طلب مباشر"
+msgstr ""
+
+#: inc/admin-guide.php
+msgid "الإصدار %s"
+msgstr ""
+
+#: inc/admin-guide.php
+msgid "كل إعدادات الألوان والخطوط والهيدر والفوتر وقوالب WooCommerce تُدار مباشرة من محرر الموقع (Site Editor) بدون بُناة صفحات إضافية."
+msgstr ""
+
+#: inc/admin-guide.php
+msgid "إنشاء صفحة هبوط جديدة"
+msgstr ""
+
+#: inc/admin-guide.php
+msgid "الألوان والخطوط العربية"
+msgstr ""
+
+#: inc/admin-guide.php
+msgid "فتح محرر الموقع"
+msgstr ""
+
+#: inc/admin-guide.php
+msgid "قوالب المتجر والـ Checkout"
+msgstr ""
+
+#: inc/admin-guide.php
+msgid "تنبيه مهم قبل الإطلاق:"
+msgstr ""
+
+#: inc/admin-guide.php
+msgid "الأسعار وآراء العملاء ونصوص السياسات داخل الأنماط الجاهزة هي أمثلة توضيحية فقط — احرص على استبدالها ببيانات متجرك الفعلية، وإدراج بلوك WooCommerce Checkout أو شورت كود إضافة الدفع عند الاستلام داخل «صندوق الطلب المباشر»."
+msgstr ""
+
+#: inc/admin-guide.php
+msgid "1. أنشئ صفحة هبوط في دقيقة"
+msgstr ""
+
+#: inc/admin-guide.php
+msgid "عند الضغط على «إضافة صفحة جديدة» ستظهر لك 4 قوالب كاملة (تجميل، إلكترونيات، أزياء، مقال تسويقي). اختر القالب المناسب، ثم بدّل قالب الصفحة من الشريط الجانبي إلى «صفحة هبوط لمنتج واحد (بدون قوائم)»."
+msgstr ""
+
+#: inc/admin-guide.php
+msgid "2. بدّل الألوان والخط العربي"
+msgstr ""
+
+#: inc/admin-guide.php
+msgid "من محرر الموقع ← الأنماط (Styles)، يمكنك الاختيار بين 6 تنسيقات ألوان (بينها الوضع الداكن) و3 خطوط عربية محلية (Cairo وTajawal وIBM Plex Sans Arabic) دون تحميل خطوط خارجية."
+msgstr ""
+
+#: inc/admin-guide.php
+msgid "3. اربط صفحة الدفع والسياسات"
+msgstr ""
+
+#: inc/admin-guide.php
+msgid "على أي صفحة دفع في متجرك (حتى لو كان رابطها بالعربية)، يمكنك اختيار قالب «صفحة إتمام الطلب (بدون تشتيت)». كما يتضمن القالب نمطًا جاهزًا لسياسات الشحن والاستبدال ونمطًا لصفحة تأكيد الطلب."
+msgstr ""
+
+#: inc/admin-guide.php
+msgid "للمزيد من الأمثلة والتحديثات الخاصة بقالب طلب مباشر، يمكنك زيارة صفحة التوثيق الرسمية."
+msgstr ""
+
+#: inc/admin-guide.php
+msgid "صفحة التوثيق والشرح"
+msgstr ""
