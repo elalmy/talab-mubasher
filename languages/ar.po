@@ -1,0 +1,1528 @@
+# Copyright (C) 2026 Ahmed Abdelhamed
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Talab Mubasher 1.0.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/talab-mubasher\n"
+"POT-Creation-Date: 2026-12-13T12:00:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: talab-mubasher\n"
+"PO-Revision-Date: 2026-12-13T12:00:00+00:00\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+#. Theme Name of the theme
+#: style.css
+#: inc/admin-guide.php:25
+msgid "Talab Mubasher"
+msgstr "طلب مباشر"
+
+#. Description of the theme
+#: style.css
+msgid "A lightweight block theme (Full Site Editing) for cash on delivery stores and single-product landing pages on WooCommerce. Built right-to-left first for Arabic stores, with an Arabic translation included. It offers full landing page patterns, sales and trust sections, 6 color schemes and 3 locally hosted Arabic fonts with no external requests."
+msgstr "قالب بلوكات خفيف (Full Site Editing) لمتاجر الدفع عند الاستلام وصفحات هبوط المنتج الواحد على WooCommerce. مبني للاتجاه من اليمين إلى اليسار أولًا ومرفق معه ترجمة عربية. يضم أنماط صفحات هبوط كاملة، وأقسام بيع وثقة، و6 تنسيقات ألوان، و3 خطوط عربية مدمجة محليًا بدون طلبات خارجية."
+
+#: functions.php:59
+msgid "Home"
+msgstr "الرئيسية"
+
+#: functions.php:65
+msgid "Blog"
+msgstr "المدونة"
+
+#: functions.php:69
+msgid "Shipping and returns policies"
+msgstr "سياسات الشحن والاستبدال"
+
+#: functions.php:74
+msgid "Daily serum offer"
+msgstr "عرض السيروم اليومي"
+
+#: functions.php:132
+msgid "Pause the announcement bar"
+msgstr "إيقاف حركة شريط الإعلانات"
+
+#: functions.php:133
+msgid "Play the announcement bar"
+msgstr "تشغيل حركة شريط الإعلانات"
+
+#: functions.php:208
+msgid "Prominent order button"
+msgstr "زر طلب بارز"
+
+#: functions.php:216
+msgid "Moving announcement bar"
+msgstr "شريط إعلانات متحرك"
+
+#: functions.php:224
+msgid "Featured bundle card"
+msgstr "بطاقة باقة مميزة"
+
+#: functions.php:232
+msgid "Customer review card"
+msgstr "بطاقة رأي عميل"
+
+#: functions.php:240
+msgid "Sale badge"
+msgstr "شارة خصم"
+
+#: functions.php:248
+msgid "Soft highlight badge"
+msgstr "شارة تمييز ناعمة"
+
+#: functions.php:256
+msgid "Old price (struck through)"
+msgstr "سعر قديم مشطوب"
+
+#: functions.php:264
+msgid "Checkmark feature list"
+msgstr "قائمة مميزات بعلامة صح"
+
+#: functions.php:272
+msgid "Styled product frame"
+msgstr "إطار منتج منسّق"
+
+#: functions.php:289
+msgid "Talab Mubasher: Full landing pages"
+msgstr "طلب مباشر: صفحات هبوط كاملة"
+
+#: functions.php:290
+msgid "Complete single-product landing pages, ready to edit in one click."
+msgstr "قوالب صفحات هبوط كاملة لمنتج واحد جاهزة للتعديل بضغطة واحدة."
+
+#: functions.php:297
+msgid "Talab Mubasher: Conversion and sales sections"
+msgstr "طلب مباشر: أقسام التحويل والبيع"
+
+#: functions.php:298
+msgid "Ready-made sections that support sales: quantity bundles, trust badges, customer reviews and FAQs."
+msgstr "أقسام جاهزة لزيادة المبيعات: باقات الكميات، شارات الثقة، آراء العملاء، والأسئلة الشائعة."
+
+#: functions.php:305
+msgid "Talab Mubasher: Store and policies"
+msgstr "طلب مباشر: المتجر والسياسات"
+
+#: functions.php:306
+msgid "Store sections, announcement bar, order confirmation page and policy pages."
+msgstr "أقسام المتجر، شريط الإعلانات، صفحة تأكيد الطلب، وصفحات السياسات."
+
+#: functions.php:375
+#: patterns/featured-products-grid.php:91
+#: patterns/featured-products-grid.php:137
+#: patterns/featured-products-grid.php:183
+#: patterns/hidden-header-landing.php:34
+msgid "Order now"
+msgstr "اطلب الآن"
+
+#: inc/admin-guide.php:24
+msgid "Talab Mubasher theme guide"
+msgstr "دليل قالب طلب مباشر"
+
+#: inc/admin-guide.php:80
+msgid "Talab Mubasher quick-start guide"
+msgstr "دليل البدء السريع لقالب طلب مباشر"
+
+#. translators: %s: Theme version number.
+#: inc/admin-guide.php:85
+#, php-format
+msgid "Version %s"
+msgstr "الإصدار %s"
+
+#: inc/admin-guide.php:92
+msgid "All colors, fonts, headers, footers and WooCommerce templates are managed in the Site Editor, with no extra page builders."
+msgstr "كل إعدادات الألوان والخطوط والهيدر والفوتر وقوالب WooCommerce تُدار مباشرة من محرر الموقع (Site Editor) بدون بُناة صفحات إضافية."
+
+#: inc/admin-guide.php:95
+msgid "Create a new landing page"
+msgstr "إنشاء صفحة هبوط جديدة"
+
+#: inc/admin-guide.php:96
+msgid "Arabic colors and fonts"
+msgstr "الألوان والخطوط العربية"
+
+#: inc/admin-guide.php:97
+msgid "Open the Site Editor"
+msgstr "فتح محرر الموقع"
+
+#: inc/admin-guide.php:98
+msgid "Store and checkout templates"
+msgstr "قوالب المتجر والـ Checkout"
+
+#: inc/admin-guide.php:103
+msgid "Important before you launch:"
+msgstr "تنبيه مهم قبل الإطلاق:"
+
+#: inc/admin-guide.php:104
+msgid "The prices, customer reviews and policy texts in the patterns are examples only. Replace them with your real store details, and add the WooCommerce Checkout block or the shortcode of your cash on delivery plugin inside the “Direct order box”."
+msgstr "الأسعار وآراء العملاء ونصوص السياسات داخل الأنماط الجاهزة هي أمثلة توضيحية فقط — احرص على استبدالها ببيانات متجرك الفعلية، وإدراج بلوك WooCommerce Checkout أو شورت كود إضافة الدفع عند الاستلام داخل «صندوق الطلب المباشر»."
+
+#: inc/admin-guide.php:109
+msgid "1. Create a landing page in a minute"
+msgstr "1. أنشئ صفحة هبوط في دقيقة"
+
+#: inc/admin-guide.php:111
+msgid "When you add a new page you can choose from 5 full page patterns (store front page, beauty, electronics, fashion, advertorial). Pick one, then switch the page template in the sidebar to “Single product landing page (no menus)”, or to “Store front page (full header and footer)” for your home page. To use a page as your home page, select it under Settings > Reading."
+msgstr "عند إضافة صفحة جديدة يمكنك الاختيار من بين 5 أنماط صفحات كاملة (واجهة متجر، تجميل، إلكترونيات، أزياء، مقال تسويقي). اختر النمط المناسب، ثم بدّل قالب الصفحة من الشريط الجانبي إلى «صفحة هبوط لمنتج واحد (بدون قوائم)»، أو إلى «واجهة المتجر (هيدر وفوتر كاملان)» لصفحتك الرئيسية. ولاستخدام صفحة كصفحة رئيسية، اخترها من الإعدادات ← القراءة."
+
+#: inc/admin-guide.php:116
+msgid "2. Change the colors and the Arabic font"
+msgstr "2. بدّل الألوان والخط العربي"
+
+#: inc/admin-guide.php:118
+msgid "In the Site Editor, open Styles to choose from 6 color schemes (including a dark one) and 3 locally hosted Arabic fonts (Cairo, Tajawal and IBM Plex Sans Arabic), with no external font requests."
+msgstr "من محرر الموقع ← الأنماط (Styles)، يمكنك الاختيار بين 6 تنسيقات ألوان (بينها الوضع الداكن) و3 خطوط عربية محلية (Cairo وTajawal وIBM Plex Sans Arabic) دون تحميل خطوط خارجية."
+
+#: inc/admin-guide.php:123
+msgid "3. Connect your checkout and policy pages"
+msgstr "3. اربط صفحة الدفع والسياسات"
+
+#: inc/admin-guide.php:125
+msgid "You can choose the “Checkout page (distraction-free)” template for any checkout page, even if its URL is in Arabic. The theme also includes a ready-made pattern for shipping and returns policies and one for the order confirmation page."
+msgstr "على أي صفحة دفع في متجرك (حتى لو كان رابطها بالعربية)، يمكنك اختيار قالب «صفحة إتمام الطلب (بدون تشتيت)». كما يتضمن القالب نمطًا جاهزًا لسياسات الشحن والاستبدال ونمطًا لصفحة تأكيد الطلب."
+
+#: inc/admin-guide.php:132
+msgid "For more examples and updates about Talab Mubasher, visit the official documentation page."
+msgstr "للمزيد من الأمثلة والتحديثات الخاصة بقالب طلب مباشر، يمكنك زيارة صفحة التوثيق الرسمية."
+
+#: inc/admin-guide.php:135
+msgid "Documentation"
+msgstr "صفحة التوثيق والشرح"
+
+#: patterns/announcement-bar.php:18
+#: patterns/announcement-bar.php:41
+msgid "Special discount on the two-piece bundle for a limited time"
+msgstr "خصم خاص على باقة القطعتين لفترة محدودة"
+
+#: patterns/announcement-bar.php:24
+#: patterns/announcement-bar.php:47
+msgid "Free shipping on value bundles"
+msgstr "شحن مجاني للباقات الموفّرة"
+
+#: patterns/announcement-bar.php:30
+#: patterns/announcement-bar.php:53
+msgid "Delivery within 24 to 72 hours"
+msgstr "توصيل خلال 24 إلى 72 ساعة"
+
+#: patterns/announcement-bar.php:3
+msgctxt "Pattern title"
+msgid "Moving top announcement bar"
+msgstr "شريط إعلانات علوي متحرك"
+
+#: patterns/announcement-bar.php:6
+msgctxt "Pattern description"
+msgid "A pure CSS moving offers bar that highlights free shipping and cash on delivery."
+msgstr "شريط عروض متحرك بـ CSS خالص بدون JavaScript لإبراز الشحن المجاني والدفع عند الاستلام."
+
+#: patterns/before-after-comparison.php:14
+msgid "Why do customers choose to order from our store?"
+msgstr "لماذا يختار العملاء الطلب من متجرنا؟"
+
+#: patterns/before-after-comparison.php:24
+msgid "A clear shopping experience"
+msgstr "تجربة شراء واضحة"
+
+#: patterns/before-after-comparison.php:27
+msgid "When you order directly from our store"
+msgstr "عند الطلب المباشر من متجرنا"
+
+#: patterns/before-after-comparison.php:32
+msgid "Clear and complete details and specifications printed on the package."
+msgstr "بيانات ومواصفات واضحة ومطبوعة بالكامل على العبوة."
+
+#: patterns/before-after-comparison.php:35
+msgid "Inspect the order and its packaging before paying the courier."
+msgstr "معاينة الطلب ومطابقة التغليف قبل سداد القيمة للمندوب."
+
+#: patterns/before-after-comparison.php:38
+msgid "A clear written exchange and returns policy with your order invoice."
+msgstr "سياسة استبدال واسترجاع مكتوبة وواضحة مع فاتورة الطلب."
+
+#: patterns/before-after-comparison.php:41
+msgid "Shipment follow-up and customer service after delivery."
+msgstr "متابعة للشحنة وخدمة عملاء متاحة بعد الاستلام."
+
+#: patterns/before-after-comparison.php:55
+msgid "Random shopping"
+msgstr "الشراء العشوائي"
+
+#: patterns/before-after-comparison.php:58
+msgid "Ordering without a guarantee or inspection"
+msgstr "الطلب بدون ضمان أو معاينة"
+
+#: patterns/before-after-comparison.php:63
+msgid "Incomplete specifications or quality that does not match the photos."
+msgstr "مواصفات غير مكتملة أو جودة غير مطابقة للصور المعروضة."
+
+#: patterns/before-after-comparison.php:66
+msgid "Sealed shipments that cannot be checked before delivery."
+msgstr "شحنات مغلقة دون إتاحة التأكّد منها قبل التسليم."
+
+#: patterns/before-after-comparison.php:69
+msgid "No clear contact address or written exchange policy."
+msgstr "غياب عنوان تواصل واضح أو سياسة استبدال مكتوبة."
+
+#: patterns/before-after-comparison.php:72
+msgid "Hard to reach or follow up after the shipment is received."
+msgstr "صعوبة التواصل أو المتابعة بعد استلام الشحنة."
+
+#: patterns/before-after-comparison.php:3
+msgctxt "Pattern title"
+msgid "Comparison: ordering from our store vs. alternatives"
+msgstr "مقارنة مزايا الطلب من متجرنا مقابل البدائل"
+
+#: patterns/before-after-comparison.php:6
+msgctxt "Pattern description"
+msgid "Two clear columns comparing the benefits of buying from your store with less reliable alternatives."
+msgstr "عمودان واضحان لمقارنة مزايا الشراء من متجرك مقابل البدائل غير المضمونة."
+
+#: patterns/cod-order-box.php:29
+msgid "Last step · Cash on delivery"
+msgstr "الخطوة الأخيرة · الدفع عند الاستلام"
+
+#: patterns/cod-order-box.php:32
+msgid "Complete your details now to confirm the order"
+msgstr "أكمل بياناتك الآن لتأكيد الطلب"
+
+#: patterns/cod-order-box.php:35
+msgid "Go straight to the checkout page, or add your preferred cash on delivery form to this section in the Site Editor."
+msgstr "انتقل مباشرة إلى صفحة إتمام الطلب، أو أدرج نموذج الدفع عند الاستلام المفضّل لديك داخل هذا القسم من محرر الموقع."
+
+#: patterns/cod-order-box.php:45
+msgid "Continue to checkout now"
+msgstr "الانتقال لإتمام الطلب الآن"
+
+#: patterns/cod-order-box.php:50
+msgid "Browse all products"
+msgstr "تصفّح جميع المنتجات"
+
+#: patterns/cod-order-box.php:57
+msgid "Your details are only used to confirm the shipment and delivery, and there are no hidden fees."
+msgstr "تُستخدم بياناتك فقط لتأكيد الشحنة والتوصيل، ولا توجد أي رسوم إضافية مخفية."
+
+#: patterns/cod-order-box.php:3
+msgctxt "Pattern title"
+msgid "Direct order box (cash on delivery)"
+msgstr "صندوق الطلب المباشر (الدفع عند الاستلام)"
+
+#: patterns/cod-order-box.php:6
+msgctxt "Pattern description"
+msgid "A styled section for completing the order. It links to the WooCommerce checkout page automatically and can hold a Checkout block or a cash on delivery form."
+msgstr "قسم منسّق لإتمام الطلب؛ يربط تلقائيًا بصفحة الدفع في WooCommerce ويمكن وضع بلوك Checkout أو نموذج الدفع عند الاستلام بداخله."
+
+#: patterns/cta-final-banner.php:16
+msgid "Reserve your bundle today and pay on delivery"
+msgstr "احجز باقتك اليوم وادفع وقت الاستلام"
+
+#: patterns/cta-final-banner.php:19
+msgid "Fast nationwide delivery · Free shipping on the two-bottle bundle · Exchange within 14 days."
+msgstr "توصيل سريع لكل المحافظات · شحن مجاني على باقة العبوتين · استبدال خلال 14 يومًا."
+
+#: patterns/cta-final-banner.php:24
+msgid "Complete your order now"
+msgstr "أكمل طلبك الآن"
+
+#: patterns/cta-final-banner.php:3
+msgctxt "Pattern title"
+msgid "Final call to action banner"
+msgstr "بانر الدعوة النهائية للطلب"
+
+#: patterns/cta-final-banner.php:6
+msgctxt "Pattern description"
+msgid "A dark, high-contrast closing section that reminds visitors of the offer before the footer."
+msgstr "قسم ختامي داكن بتباين عالٍ لتذكير الزائر بالعرض قبل الفوتر."
+
+#: patterns/faq-cod.php:14
+msgid "Frequently asked questions before ordering"
+msgstr "الأسئلة الشائعة قبل الطلب"
+
+#: patterns/faq-cod.php:19
+msgid "Can I check the shipment before paying the courier?"
+msgstr "هل يمكنني مراجعة الشحنة قبل الدفع للمندوب؟"
+
+#: patterns/faq-cod.php:21
+msgid "Yes, you can open the parcel and check the product and quantity in front of the courier before paying."
+msgstr "نعم، يحق لك فتح الطرد والتأكّد من مطابقة المنتج والكمية أمام مندوب التوصيل قبل دفع المبلغ."
+
+#: patterns/faq-cod.php:28
+msgid "How long does delivery take?"
+msgstr "كم تستغرق مدة التوصيل؟"
+
+#: patterns/faq-cod.php:30
+msgid "Orders arrive in major cities within 24 to 48 working hours, and in other regions within two to four working days after phone confirmation."
+msgstr "يصل الطلب داخل المدن الرئيسية خلال 24 إلى 48 ساعة عمل، ولباقي المحافظات خلال يومين إلى أربعة أيام عمل بعد التأكيد الهاتفي."
+
+#: patterns/faq-cod.php:37
+msgid "Do I need a bank card to complete the order?"
+msgstr "هل أحتاج إلى بطاقة بنكية لإتمام الطلب؟"
+
+#: patterns/faq-cod.php:39
+msgid "No. Just enter your name, phone number and address. Our team will call you to confirm the date, then you pay in cash on delivery."
+msgstr "لا. يكفي إدخال الاسم ورقم الهاتف والعنوان، وسيتصل بك فريقنا لتأكيد الموعد ثم تدفع نقدًا وقت الاستلام."
+
+#: patterns/faq-cod.php:46
+msgid "How do I request an exchange or a return if needed?"
+msgstr "كيف أطلب الاستبدال أو الاسترجاع عند الحاجة؟"
+
+#: patterns/faq-cod.php:48
+msgid "Exchanges and returns are available within 14 days of delivery for a manufacturing defect or a difference in specifications. Contact us with your order number."
+msgstr "يتاح الاستبدال والاسترجاع خلال 14 يومًا من الاستلام في حال وجود عيب صناعة أو اختلاف في المواصفات عبر التواصل برقم الطلب."
+
+#: patterns/faq-cod.php:3
+msgctxt "Pattern title"
+msgid "Cash on delivery FAQ"
+msgstr "الأسئلة الشائعة للدفع عند الاستلام"
+
+#: patterns/faq-cod.php:6
+msgctxt "Pattern description"
+msgid "An interactive FAQ list built with the native core/details block, with no extra JavaScript."
+msgstr "قائمة أسئلة شائعة تفاعلية ببلوك core/details الأصلي بدون JavaScript إضافي."
+
+#: patterns/featured-products-grid.php:29
+msgid "More products available in the store"
+msgstr "منتجات أخرى متاحة في المتجر"
+
+#: patterns/featured-products-grid.php:34
+msgid "A selection ready for fast shipping with cash on delivery."
+msgstr "تشكيلة جاهزة للشحن السريع مع الدفع عند الاستلام."
+
+#: patterns/featured-products-grid.php:60
+msgid "Matte black wireless noise-cancelling headphones"
+msgstr "سماعة رأس لاسلكية بعزل ضوضاء باللون الأسود المطفي"
+
+#: patterns/featured-products-grid.php:64
+msgid "22% off"
+msgstr "خصم 22%"
+
+#: patterns/featured-products-grid.php:69
+msgid "Wireless headphones with active noise cancellation"
+msgstr "سماعة رأس لاسلكية بعزل ضوضاء نشط"
+
+#: patterns/featured-products-grid.php:76
+#: patterns/page-landing-electronics.php:32
+msgid "EGP 1,450"
+msgstr "1,450 ج.م"
+
+#: patterns/featured-products-grid.php:81
+#: patterns/page-landing-electronics.php:35
+msgid "EGP 1,850"
+msgstr "1,850 ج.م"
+
+#: patterns/featured-products-grid.php:106
+msgid "Concentrated amber and wood perfume bottle with a wooden cap"
+msgstr "زجاجة عطر عنبر وأخشاب مركّز بغطاء خشبي"
+
+#: patterns/featured-products-grid.php:110
+msgid "25% off"
+msgstr "خصم 25%"
+
+#: patterns/featured-products-grid.php:115
+msgid "Concentrated amber and wood perfume, 100 ml"
+msgstr "عطر عنبر وأخشاب مركّز 100 مل"
+
+#: patterns/featured-products-grid.php:122
+msgid "EGP 750"
+msgstr "750 ج.م"
+
+#: patterns/featured-products-grid.php:127
+msgid "EGP 1,000"
+msgstr "1,000 ج.م"
+
+#: patterns/featured-products-grid.php:152
+msgid "Dark gray heavyweight cotton hoodie set with a brown leather bag"
+msgstr "طقم هودي قطن ثقيل رمادي داكن مع حقيبة جلدية بنّية"
+
+#: patterns/featured-products-grid.php:156
+msgid "20% off"
+msgstr "خصم 20%"
+
+#: patterns/featured-products-grid.php:161
+msgid "Heavyweight cotton hoodie and leather bag set"
+msgstr "طقم هودي قطن ثقيل وحقيبة جلدية"
+
+#: patterns/featured-products-grid.php:168
+msgid "EGP 920"
+msgstr "920 ج.م"
+
+#: patterns/featured-products-grid.php:173
+msgid "EGP 1,150"
+msgstr "1,150 ج.م"
+
+#: patterns/featured-products-grid.php:3
+msgctxt "Pattern title"
+msgid "Featured products grid (latest offers)"
+msgstr "شبكة منتجات مختارة (أحدث العروض)"
+
+#: patterns/featured-products-grid.php:6
+msgctxt "Pattern description"
+msgid "Shows the latest published WooCommerce products with the Product Collection block, with demo cards while there are no products yet."
+msgstr "يعرض أحدث منتجات WooCommerce المنشورة تلقائيًا عبر بلوك Product Collection، مع بطاقات عرض تجريبية عند عدم وجود منتجات بعد."
+
+#: patterns/hero-single-product.php:18
+msgid "Most ordered this month · Cash on delivery"
+msgstr "الأكثر طلبًا هذا الشهر · الدفع عند الاستلام"
+
+#: patterns/hero-single-product.php:22
+msgid "Daily hydration serum with a light plant-based formula"
+msgstr "سيروم الترطيب اليومي بتركيبة نباتية خفيفة"
+
+#: patterns/hero-single-product.php:26
+msgid "Absorbs within seconds with no greasy residue. Gives steady hydration all day and suits normal, combination and sensitive skin."
+msgstr "تمتصّه البشرة خلال ثوانٍ دون أثر دهني. يمنح ترطيبًا ثابتًا طوال اليوم ويناسب البشرة العادية والمختلطة والحساسة."
+
+#: patterns/hero-single-product.php:32
+#: patterns/quantity-bundles.php:37
+msgid "EGP 490"
+msgstr "490 ج.م"
+
+#: patterns/hero-single-product.php:35
+msgid "EGP 690"
+msgstr "690 ج.م"
+
+#: patterns/hero-single-product.php:38
+msgid "Save EGP 200 (29%)"
+msgstr "وفّر 200 ج.م (29%)"
+
+#: patterns/hero-single-product.php:46
+msgid "Free of fragrance and parabens and tested on sensitive skin."
+msgstr "خالٍ من العطور والبارابين ومختبر على البشرة الحساسة."
+
+#: patterns/hero-single-product.php:49
+msgid "50 ml glass bottle that lasts 6 to 8 weeks of daily use."
+msgstr "عبوة زجاجية 50 مل تكفي من 6 إلى 8 أسابيع من الاستخدام اليومي."
+
+#: patterns/hero-single-product.php:52
+msgid "Available in value bundles with free shipping on two pieces or more."
+msgstr "متاح بباقات توفير مع شحن مجاني عند طلب قطعتين أو أكثر."
+
+#: patterns/hero-single-product.php:60
+msgid "Order now, pay on delivery"
+msgstr "اطلب الآن والدفع عند الاستلام"
+
+#: patterns/hero-single-product.php:63
+msgid "View value bundles"
+msgstr "عرض باقات التوفير"
+
+#: patterns/hero-single-product.php:73
+msgid "Daily hydration serum bottle with a gold cap next to its box"
+msgstr "عبوة سيروم الترطيب اليومي بغطاء ذهبي مع العلبة الكرتونية"
+
+#: patterns/hero-single-product.php:3
+msgctxt "Pattern title"
+msgid "High-converting single product hero"
+msgstr "بطل منتج واحد عالي التحويل"
+
+#: patterns/hero-single-product.php:6
+msgctxt "Pattern description"
+msgid "The opening section of a single-product landing page, with the product image, before and after prices, a savings badge and a direct order button."
+msgstr "القسم الافتتاحي لصفحة هبوط منتج واحد مع صورة المنتج والسعر قبل وبعد وشارة التوفير وزر الطلب المباشر."
+
+#: patterns/hidden-404.php:16
+msgid "Page not found"
+msgstr "الصفحة المطلوبة غير موجودة"
+
+#: patterns/hidden-404.php:19
+msgid "The product or page link may have changed. Search for what you need below or go back to the home page."
+msgstr "ربما تم تغيير رابط المنتج أو الصفحة. يمكنك البحث عمّا تريده أدناه أو العودة إلى الرئيسية."
+
+#: patterns/hidden-404.php:21
+#: patterns/hidden-search-box.php:10
+msgid "Search the store"
+msgstr "ابحث في المتجر"
+
+#: patterns/hidden-404.php:21
+msgid "Type a product or article name..."
+msgstr "اكتب اسم المنتج أو المقال..."
+
+#: patterns/hidden-404.php:21
+#: patterns/hidden-search-box.php:10
+msgid "Search"
+msgstr "بحث"
+
+#: patterns/hidden-404.php:25
+msgid "Back to the home page"
+msgstr "العودة إلى الصفحة الرئيسية"
+
+#: patterns/hidden-404.php:3
+msgctxt "Pattern title"
+msgid "404 page not found"
+msgstr "صفحة 404 غير موجودة"
+
+#: patterns/hidden-blog-heading.php:13
+msgid "Blog and guides"
+msgstr "المدونة والأدلة"
+
+#: patterns/hidden-blog-heading.php:16
+msgid "Practical articles and experiences that help you choose the right product and get the most out of it."
+msgstr "مقالات وتجارب عملية تساعدك على اختيار المنتج الأنسب والاستفادة منه بأفضل شكل."
+
+#: patterns/hidden-blog-heading.php:3
+msgctxt "Pattern title"
+msgid "Blog heading"
+msgstr "عنوان المدونة"
+
+#: patterns/hidden-footer-minimal.php:24
+msgid "Shipping policy · Returns policy · Cash on delivery · Privacy"
+msgstr "سياسة الشحن · سياسة الاسترجاع · الدفع عند الاستلام · الخصوصية"
+
+#: patterns/hidden-footer-minimal.php:3
+msgctxt "Pattern title"
+msgid "Minimal footer for landing and checkout pages"
+msgstr "فوتر مصغّر لصفحات الهبوط والدفع"
+
+#: patterns/hidden-footer-store.php:38
+msgid "A store that delivers products straight to your door, with cash on delivery available."
+msgstr "متجر عربي لتوصيل المنتجات مباشرة إلى باب البيت مع خيار الدفع عند الاستلام."
+
+#: patterns/hidden-footer-store.php:46
+msgid "Quick links"
+msgstr "روابط سريعة"
+
+#: patterns/hidden-footer-store.php:48
+msgid "Footer"
+msgstr "الفوتر"
+
+#: patterns/hidden-footer-store.php:56
+msgid "Policies"
+msgstr "السياسات"
+
+#: patterns/hidden-footer-store.php:74
+msgid "Customer service"
+msgstr "خدمة العملاء"
+
+#: patterns/hidden-footer-store.php:77
+msgid "Contact us during working hours to confirm orders and ask questions."
+msgstr "تواصل معنا خلال ساعات العمل الرسمية لتأكيد الطلبات والاستفسارات."
+
+#: patterns/hidden-footer-store.php:80
+msgid "Cash on delivery · Nationwide shipping"
+msgstr "الدفع عند الاستلام · شحن لجميع المحافظات"
+
+#: patterns/hidden-footer-store.php:100
+msgid "· All rights reserved."
+msgstr "· جميع الحقوق محفوظة."
+
+#: patterns/hidden-footer-store.php:106
+msgid "Designed with the Talab Mubasher theme"
+msgstr "مصمّم بقالب طلب مباشر"
+
+#: patterns/hidden-footer-store.php:3
+msgctxt "Pattern title"
+msgid "Full store footer"
+msgstr "فوتر المتجر الكامل"
+
+#: patterns/hidden-header-checkout.php:22
+msgid "Direct checkout · Cash on delivery"
+msgstr "إتمام الطلب المباشر · الدفع عند الاستلام"
+
+#: patterns/hidden-header-checkout.php:3
+msgctxt "Pattern title"
+msgid "Checkout page header"
+msgstr "هيدر صفحة إتمام الطلب"
+
+#: patterns/hidden-header-landing.php:15
+msgid "Limited-time offer with cash on delivery and fast shipping"
+msgstr "عرض لفترة محدودة مع الدفع عند الاستلام والشحن السريع"
+
+#: patterns/hidden-header-landing.php:3
+msgctxt "Pattern title"
+msgid "Landing page header (distraction-free)"
+msgstr "هيدر صفحة الهبوط (بدون تشتيت)"
+
+#: patterns/hidden-header-store.php:28
+#: patterns/hidden-header-store.php:51
+msgid "Cash on delivery nationwide"
+msgstr "الدفع عند الاستلام في جميع المحافظات"
+
+#: patterns/hidden-header-store.php:34
+#: patterns/hidden-header-store.php:57
+msgid "Free shipping when you order two pieces or more"
+msgstr "شحن مجاني عند طلب قطعتين أو أكثر"
+
+#: patterns/hidden-header-store.php:40
+#: patterns/hidden-header-store.php:63
+msgid "Exchanges and returns within 14 days"
+msgstr "استبدال واسترجاع خلال 14 يومًا"
+
+#: patterns/hidden-header-store.php:92
+msgid "Browse offers"
+msgstr "تصفّح العروض"
+
+#: patterns/hidden-header-store.php:3
+msgctxt "Pattern title"
+msgid "Full store header"
+msgstr "هيدر المتجر الكامل"
+
+#: patterns/hidden-no-results.php:13
+msgid "No results matched your search. Try other keywords or browse the latest offers."
+msgstr "لم نجد نتائج مطابقة لبحثك. جرّب كلمات بحث أخرى أو تصفّح أحدث العروض."
+
+#: patterns/hidden-no-results.php:3
+msgctxt "Pattern title"
+msgid "No results"
+msgstr "لا توجد نتائج"
+
+#: patterns/hidden-search-box.php:10
+msgid "Search for a product or article..."
+msgstr "ابحث عن منتج أو مقال..."
+
+#: patterns/hidden-search-box.php:3
+msgctxt "Pattern title"
+msgid "Search box"
+msgstr "صندوق البحث"
+
+#: patterns/page-advertorial-presell.php:17
+msgid "Report and hands-on review · 3 minute read"
+msgstr "تقرير وتجربة عملية · قراءة في 3 دقائق"
+
+#: patterns/page-advertorial-presell.php:21
+msgid "Why do some moisturizers fall short of expectations, and what is the practical alternative today?"
+msgstr "لماذا لا تمنح بعض منتجات الترطيب النتيجة المتوقّعة، وما البديل العملي اليوم؟"
+
+#: patterns/page-advertorial-presell.php:25
+msgid "A short look at why dryness keeps coming back despite using several products, and how a simpler daily routine helps you get better results at a lower cost."
+msgstr "مراجعة مختصرة لسبب تكرّر الجفاف رغم استخدام أكثر من منتج، وكيف يساعد تبسيط الروتين اليومي على الوصول لنتيجة أفضل بتكلفة أقل."
+
+#: patterns/page-advertorial-presell.php:29
+msgid "Plant-based daily hydration serum bottle"
+msgstr "عبوة السيروم النباتي للترطيب اليومي"
+
+#: patterns/page-advertorial-presell.php:33
+msgid "1. Where does the problem really start?"
+msgstr "1. أين تبدأ المشكلة فعليًا؟"
+
+#: patterns/page-advertorial-presell.php:37
+msgid "Many people buy several products every month looking for a quick fix, but the cause is often heavy formulas or added fragrance that strain the skin with daily use."
+msgstr "يشتري كثير من الناس منتجات متعدّدة كل شهر بحثًا عن حل سريع، لكن السبب غالبًا يكون الاعتماد على تركيبات ثقيلة أو عطور مضافة تُجهد البشرة مع الاستخدام اليومي."
+
+#: patterns/page-advertorial-presell.php:41
+msgid "“The real difference showed when I stopped switching between four products and kept to one clear step, morning and evening.”"
+msgstr "«ظهر الفرق الحقيقي عندما توقفت عن التنقّل بين أربعة منتجات والتزمت بخطوة واحدة واضحة صباحًا ومساءً.»"
+
+#: patterns/page-advertorial-presell.php:45
+msgid "2. Three things that set the suggested alternative apart"
+msgstr "2. ثلاث نقاط تميّز البديل المقترح"
+
+#: patterns/page-advertorial-presell.php:51
+msgid "A concentrated, fast-absorbing formula that takes no more than a minute a day."
+msgstr "تركيبة مركّزة وسريعة الامتصاص لا تستغرق أكثر من دقيقة يوميًا."
+
+#: patterns/page-advertorial-presell.php:54
+msgid "Fully disclosed ingredients, free of fragrance and parabens."
+msgstr "مكوّنات معلنة بالكامل وخالية من العطور والبارابين."
+
+#: patterns/page-advertorial-presell.php:57
+msgid "Available with cash on delivery and the option to check the shipment before paying."
+msgstr "متاح بالدفع عند الاستلام مع خيار مراجعة الشحنة قبل السداد."
+
+#: patterns/page-advertorial-presell.php:65
+msgid "The current offer is available for a limited time"
+msgstr "العرض الحالي متاح لفترة محدودة"
+
+#: patterns/page-advertorial-presell.php:68
+msgid "See the bundle details and the current discount, and order directly with cash on delivery."
+msgstr "اطّلع على تفاصيل الباقات والخصم الحالي، واطلب مباشرة بالدفع عند الاستلام."
+
+#: patterns/page-advertorial-presell.php:73
+msgid "Go to the offer and order page"
+msgstr "انتقل إلى صفحة العرض والطلب المباشر"
+
+#: patterns/page-advertorial-presell.php:3
+msgctxt "Pattern title"
+msgid "Advertorial page (pre-sell)"
+msgstr "صفحة مقال تسويقي (Advertorial / Pre-Sell)"
+
+#: patterns/page-advertorial-presell.php:9
+msgctxt "Pattern description"
+msgid "A ready-made advertorial for social media campaigns that presents the problem and the solution and leads visitors to the order page."
+msgstr "قالب مقال بيعي (Advertorial) جاهز لحملات السوشيال ميديا يعرض المشكلة والحل ويوجّه الزائر مباشرة لصفحة الطلب."
+
+#: patterns/page-landing-beauty.php:3
+msgctxt "Pattern title"
+msgid "Full landing page: Beauty and care"
+msgstr "صفحة هبوط كاملة — التجميل والعناية"
+
+#: patterns/page-landing-beauty.php:9
+msgctxt "Pattern description"
+msgid "A complete landing page for a beauty or care product: hero, trust badges, benefits, comparison, value bundles, WhatsApp-style reviews, FAQ and order box."
+msgstr "صفحة هبوط متكاملة لمنتج عناية وتجميل: هيرو، شارات ثقة، فوائد، مقارنة، باقات توفير، آراء واتساب، أسئلة شائعة، وصندوق الطلب."
+
+#: patterns/page-landing-electronics.php:21
+msgid "12-month replacement warranty · Fast shipping"
+msgstr "ضمان استبدال 12 شهرًا · شحن سريع"
+
+#: patterns/page-landing-electronics.php:24
+msgid "Wireless headphones with active noise cancellation and a 40-hour battery"
+msgstr "سماعة رأس لاسلكية بعزل ضوضاء نشط وبطارية 40 ساعة"
+
+#: patterns/page-landing-electronics.php:27
+msgid "Clear sound for calls and daily work, fast USB-C charging, and comfortable ear cushions for long use."
+msgstr "صوت واضح للمكالمات والعمل اليومي، شحن سريع بمنفذ USB-C، ووسائد أذن مريحة للاستخدام الطويل."
+
+#: patterns/page-landing-electronics.php:38
+msgid "Save EGP 400"
+msgstr "وفّر 400 ج.م"
+
+#: patterns/page-landing-electronics.php:45
+msgid "Order yours now, pay on delivery"
+msgstr "اطلبها الآن والدفع عند الاستلام"
+
+#: patterns/page-landing-electronics.php:54
+msgid "Black wireless noise-cancelling headphones"
+msgstr "سماعة رأس لاسلكية بعزل ضوضاء باللون الأسود"
+
+#: patterns/page-landing-electronics.php:68
+msgid "Full technical specifications"
+msgstr "المواصفات الفنية الكاملة"
+
+#: patterns/page-landing-electronics.php:71
+msgid "Connectivity"
+msgstr "الاتصال"
+
+#: patterns/page-landing-electronics.php:71
+msgid "Bluetooth 5.3 + wired AUX port"
+msgstr "Bluetooth 5.3 + منفذ AUX سلكي"
+
+#: patterns/page-landing-electronics.php:71
+msgid "Battery life"
+msgstr "عمر البطارية"
+
+#: patterns/page-landing-electronics.php:71
+msgid "Up to 40 hours of continuous playback"
+msgstr "حتى 40 ساعة تشغيل متواصل"
+
+#: patterns/page-landing-electronics.php:71
+msgid "Fast charging"
+msgstr "الشحن السريع"
+
+#: patterns/page-landing-electronics.php:71
+msgid "10 minutes of charging gives 4 hours of use (USB-C)"
+msgstr "10 دقائق شحن تعطي 4 ساعات استخدام (USB-C)"
+
+#: patterns/page-landing-electronics.php:71
+msgid "In the box"
+msgstr "محتويات العلبة"
+
+#: patterns/page-landing-electronics.php:71
+msgid "Headphones + charging cable + audio cable + protective case"
+msgstr "السماعة + كابل شحن + كابل صوت + جراب حماية"
+
+#: patterns/page-landing-electronics.php:3
+msgctxt "Pattern title"
+msgid "Full landing page: Electronics and devices"
+msgstr "صفحة هبوط كاملة — الإلكترونيات والأجهزة"
+
+#: patterns/page-landing-electronics.php:9
+msgctxt "Pattern description"
+msgid "A landing page for an electronics product with a technical specifications table, comparison, customer reviews and a cash on delivery box."
+msgstr "صفحة هبوط لمنتج إلكتروني تشمل جدول المواصفات الفنية والمقارنة وآراء العملاء وصندوق الدفع عند الاستلام."
+
+#: patterns/page-landing-fashion.php:21
+msgid "100% natural cotton · Free size exchange"
+msgstr "قطن طبيعي 100% · استبدال مقاس مجاني"
+
+#: patterns/page-landing-fashion.php:24
+msgid "Heavyweight cotton hoodie with a relaxed fit, sizes M to 3XL"
+msgstr "هودي قطن ثقيل بقَصّة مريحة ومقاسات من M إلى 3XL"
+
+#: patterns/page-landing-fashion.php:27
+msgid "Heavy fleece cotton that does not pill or fade with repeated washing, with strong stitching made for daily wear."
+msgstr "قطن ميلتون ثقيل لا يتنسّل ولا يتغيّر لونه مع الغسيل المتكرر، مع خياطة متينة تناسب الاستخدام اليومي."
+
+#: patterns/page-landing-fashion.php:32
+msgid "EGP 650"
+msgstr "650 ج.م"
+
+#: patterns/page-landing-fashion.php:35
+#: patterns/quantity-bundles.php:75
+msgid "EGP 850"
+msgstr "850 ج.م"
+
+#: patterns/page-landing-fashion.php:38
+msgid "Save EGP 200"
+msgstr "وفّر 200 ج.م"
+
+#: patterns/page-landing-fashion.php:45
+msgid "Choose your size and order now"
+msgstr "اختر مقاسك واطلب الآن"
+
+#: patterns/page-landing-fashion.php:54
+msgid "Heavyweight cotton hoodie and an elegant leather bag"
+msgstr "هودي قطن ثقيل وحقيبة جلدية أنيقة"
+
+#: patterns/page-landing-fashion.php:68
+msgid "Size guide by weight"
+msgstr "دليل المقاسات حسب الوزن"
+
+#: patterns/page-landing-fashion.php:71
+msgid "Size"
+msgstr "المقاس"
+
+#: patterns/page-landing-fashion.php:71
+msgid "Suitable weight"
+msgstr "الوزن المناسب"
+
+#: patterns/page-landing-fashion.php:71
+msgid "Width (cm)"
+msgstr "العرض (سم)"
+
+#: patterns/page-landing-fashion.php:71
+msgid "Length (cm)"
+msgstr "الطول (سم)"
+
+#: patterns/page-landing-fashion.php:71
+msgid "55 to 68 kg"
+msgstr "55 إلى 68 كجم"
+
+#: patterns/page-landing-fashion.php:71
+msgid "68 to 80 kg"
+msgstr "68 إلى 80 كجم"
+
+#: patterns/page-landing-fashion.php:71
+msgid "80 to 92 kg"
+msgstr "80 إلى 92 كجم"
+
+#: patterns/page-landing-fashion.php:71
+msgid "92 to 105 kg"
+msgstr "92 إلى 105 كجم"
+
+#: patterns/page-landing-fashion.php:71
+msgid "105 to 118 kg"
+msgstr "105 إلى 118 كجم"
+
+#: patterns/page-landing-fashion.php:3
+msgctxt "Pattern title"
+msgid "Full landing page: Fashion and clothing"
+msgstr "صفحة هبوط كاملة — الأزياء والملابس"
+
+#: patterns/page-landing-fashion.php:9
+msgctxt "Pattern description"
+msgid "A landing page for clothing and accessories with a full size guide table, value bundles and customer reviews."
+msgstr "صفحة هبوط لمنتج ملابس وإكسسوارات مع جدول دليل المقاسات الكامل وباقات التوفير وآراء العملاء."
+
+#: patterns/page-storefront.php:3
+msgctxt "Pattern title"
+msgid "Full page: Store front page"
+msgstr "صفحة كاملة: واجهة المتجر"
+
+#: patterns/page-storefront.php:9
+msgctxt "Pattern description"
+msgid "A complete store front page: hero, trust badges, featured products, benefits, bundles, order box, reviews, FAQ and a closing call to action."
+msgstr "واجهة متجر كاملة: بطل المنتج، شارات الثقة، منتجات مختارة، فوائد، باقات، صندوق الطلب، آراء العملاء، أسئلة شائعة ودعوة ختامية للطلب."
+
+#: patterns/product-benefits.php:16
+msgid "Why do customers choose this serum?"
+msgstr "لماذا يختار العملاء هذا السيروم؟"
+
+#: patterns/product-benefits.php:19
+msgid "Four practical details that set the formula and its daily use apart."
+msgstr "أربع تفاصيل عملية تميّز التركيبة وطريقة الاستخدام اليومي."
+
+#: patterns/product-benefits.php:34
+msgid "Light, fast-absorbing texture"
+msgstr "قوام خفيف وسريع الامتصاص"
+
+#: patterns/product-benefits.php:37
+msgid "Absorbs in less than a minute with no shiny layer, so it is easy to use in the morning before going out or under sunscreen."
+msgstr "يمتصّ خلال أقل من دقيقة ولا يترك طبقة لامعة، فيسهل استخدامه صباحًا قبل الخروج أو تحت واقي الشمس."
+
+#: patterns/product-benefits.php:52
+msgid "Clear, documented ingredients"
+msgstr "مكوّنات واضحة وموثّقة"
+
+#: patterns/product-benefits.php:55
+msgid "Combines hyaluronic acid, green tea extract and panthenol in a balanced ratio that is fully listed on the bottle."
+msgstr "يجمع بين الهيالورونيك وخلاصة الشاي الأخضر والبانثينول بنسبة متوازنة ومكتوبة بالكامل على العبوة."
+
+#: patterns/product-benefits.php:70
+msgid "Direct price and better-value bundles"
+msgstr "سعر مباشر وباقات أوفر"
+
+#: patterns/product-benefits.php:73
+msgid "Buy directly from the store for less than at pharmacies, with an extra discount and free shipping on the two-piece and three-piece bundles."
+msgstr "تشتري من المتجر مباشرة بسعر أقل من الصيدليات، مع خصم إضافي وشحن مجاني على باقتي القطعتين والثلاث قطع."
+
+#: patterns/product-benefits.php:88
+msgid "Secure packaging and confirmation before shipping"
+msgstr "تغليف محكم وتأكيد قبل الشحن"
+
+#: patterns/product-benefits.php:91
+msgid "The bottle arrives in shock-resistant packaging, and our team calls you to confirm the address before handing it to the shipping company."
+msgstr "تصل العبوة داخل تغليف واقٍ من الصدمات، ويتصل بك فريقنا لتأكيد العنوان قبل تسليمها لشركة الشحن."
+
+#: patterns/product-benefits.php:3
+msgctxt "Pattern title"
+msgid "Product features and benefits section"
+msgstr "قسم مميزات وفوائد المنتج"
+
+#: patterns/product-benefits.php:6
+msgctxt "Pattern description"
+msgid "Four clear cards that explain the practical benefits of the product before the prices and bundles."
+msgstr "أربع بطاقات واضحة لشرح الفوائد العملية للمنتج قبل عرض الأسعار والباقات."
+
+#: patterns/quantity-bundles.php:16
+msgid "Value bundles of the daily hydration serum"
+msgstr "باقات التوفير على سيروم الترطيب اليومي"
+
+#: patterns/quantity-bundles.php:19
+msgid "Choose the quantity that suits you, with a bigger discount and free shipping on the two-piece and three-piece bundles."
+msgstr "اختر الكمية المناسبة لاستخدامك، مع خصم أعلى وشحن مجاني على باقتي القطعتين والثلاث قطع."
+
+#: patterns/quantity-bundles.php:31
+msgid "To try it out"
+msgstr "للتجربة"
+
+#: patterns/quantity-bundles.php:34
+msgid "One bottle"
+msgstr "عبوة واحدة"
+
+#: patterns/quantity-bundles.php:40
+msgid "Instead of EGP 690"
+msgstr "بدلاً من 690 ج.م"
+
+#: patterns/quantity-bundles.php:45
+msgid "Save EGP 200 on the regular price"
+msgstr "توفير 200 ج.م عن السعر المعتاد"
+
+#: patterns/quantity-bundles.php:48
+msgid "Lasts up to two months of daily use"
+msgstr "تكفي حتى شهرين من الاستخدام اليومي"
+
+#: patterns/quantity-bundles.php:55
+msgid "Order one bottle"
+msgstr "اطلب عبوة واحدة"
+
+#: patterns/quantity-bundles.php:69
+msgid "Most ordered · Free shipping"
+msgstr "الأكثر طلبًا · شحن مجاني"
+
+#: patterns/quantity-bundles.php:72
+msgid "Two-bottle bundle"
+msgstr "باقة العبوتين"
+
+#: patterns/quantity-bundles.php:78
+msgid "Instead of EGP 1,380 (EGP 425 per bottle)"
+msgstr "بدلاً من 1,380 ج.م (425 ج.م للعبوة)"
+
+#: patterns/quantity-bundles.php:83
+msgid "Save EGP 530 with completely free shipping"
+msgstr "توفير 530 ج.م مع شحن مجاني كامل"
+
+#: patterns/quantity-bundles.php:86
+msgid "Priority order preparation and dispatch"
+msgstr "أولوية في تجهيز الطلب وخروجه للشحن"
+
+#: patterns/quantity-bundles.php:89
+msgid "Lasts four full months"
+msgstr "تكفي أربعة أشهر كاملة"
+
+#: patterns/quantity-bundles.php:96
+msgid "Order the two-bottle bundle now"
+msgstr "اطلب باقة العبوتين الآن"
+
+#: patterns/quantity-bundles.php:110
+msgid "Best price per bottle"
+msgstr "أفضل سعر للعبوة"
+
+#: patterns/quantity-bundles.php:113
+msgid "Family bundle (3 bottles)"
+msgstr "باقة العائلة (3 عبوات)"
+
+#: patterns/quantity-bundles.php:116
+msgid "EGP 1,170"
+msgstr "1,170 ج.م"
+
+#: patterns/quantity-bundles.php:119
+msgid "Instead of EGP 2,070 (EGP 390 per bottle)"
+msgstr "بدلاً من 2,070 ج.م (390 ج.م للعبوة)"
+
+#: patterns/quantity-bundles.php:124
+msgid "Save EGP 900 with fast free shipping"
+msgstr "توفير 900 ج.م مع شحن مجاني سريع"
+
+#: patterns/quantity-bundles.php:127
+msgid "Great for sharing with the family or extended use"
+msgstr "مناسبة للمشاركة العائلية أو الاستخدام الممتد"
+
+#: patterns/quantity-bundles.php:134
+msgid "Order 3 bottles now"
+msgstr "اطلب 3 عبوات الآن"
+
+#: patterns/quantity-bundles.php:3
+msgctxt "Pattern title"
+msgid "Quantity and value bundle cards"
+msgstr "بطاقات باقات الكميات والتوفير"
+
+#: patterns/quantity-bundles.php:6
+msgctxt "Pattern description"
+msgid "Three sales bundles that raise the average order value (one piece, two pieces with a discount, and three pieces with free shipping)."
+msgstr "ثلاث باقات بيع لرفع متوسط قيمة الطلب (قطعة، قطعتين مع خصم، وثلاث قطع مع شحن مجاني)."
+
+#: patterns/store-policies.php:14
+msgid "First: Shipping and delivery policy"
+msgstr "أولًا: سياسة الشحن والتوصيل"
+
+#: patterns/store-policies.php:19
+msgid "Orders are prepared and confirmed by phone during working hours, on the same day or the next day at the latest."
+msgstr "يتم تجهيز الطلب وتأكيده هاتفيًا خلال ساعات العمل الرسمية في نفس اليوم أو اليوم التالي كحد أقصى."
+
+#: patterns/store-policies.php:22
+msgid "Delivery takes 24 to 48 working hours in major cities, and 2 to 4 working days in other regions."
+msgstr "مدة التوصيل داخل المدن الرئيسية من 24 إلى 48 ساعة عمل، ولباقي المحافظات من 2 إلى 4 أيام عمل."
+
+#: patterns/store-policies.php:25
+msgid "The shipping cost is shown clearly before the order is confirmed, and value bundles ship free under the current offer."
+msgstr "تكلفة الشحن تظهر بوضوح قبل تأكيد الطلب، وتُعفى الباقات الموفّرة من مصاريف الشحن وفق العرض الساري."
+
+#: patterns/store-policies.php:31
+msgid "Second: Cash on delivery and inspection policy"
+msgstr "ثانيًا: سياسة الدفع عند الاستلام والمعاينة"
+
+#: patterns/store-policies.php:34
+msgid "The store offers cash on delivery with no hidden fees. Customers may inspect the shipment in front of the courier to check the product, the quantity and the packaging before paying."
+msgstr "يتيح المتجر خدمة الدفع نقدًا عند الاستلام دون أي رسوم إضافية مخفية. يحق للعميل معاينة الشحنة أمام المندوب للتأكّد من مطابقة المنتج والكمية وسلامة التغليف قبل السداد."
+
+#: patterns/store-policies.php:38
+msgid "Third: Exchange and returns policy"
+msgstr "ثالثًا: سياسة الاستبدال والاسترجاع"
+
+#: patterns/store-policies.php:43
+msgid "Customers may request an exchange or a return within 14 days of delivery, provided the product is in its original condition and packaging."
+msgstr "يحق للعميل طلب الاستبدال أو الاسترجاع خلال 14 يومًا من تاريخ الاستلام بشرط وجود المنتج في حالته الأصلية وعبوته."
+
+#: patterns/store-policies.php:46
+msgid "If there is a manufacturing defect or a preparation error, the store covers all shipping and exchange costs."
+msgstr "في حال وجود عيب صناعة أو خطأ في التجهيز، يتحمّل المتجر كامل مصاريف الشحن والاستبدال."
+
+#: patterns/store-policies.php:49
+msgid "To open an exchange or return request, contact customer service with your order number and registered phone number."
+msgstr "لفتح طلب استبدال أو استرجاع، تواصل مع خدمة العملاء برقم الطلب ورقم الهاتف المسجّل."
+
+#: patterns/store-policies.php:3
+msgctxt "Pattern title"
+msgid "Store policies page (shipping, returns and COD)"
+msgstr "صفحة سياسات المتجر (الشحن والاسترجاع والـ COD)"
+
+#: patterns/store-policies.php:6
+msgctxt "Pattern description"
+msgid "Ready-made, formatted text for the shipping, exchange and cash on delivery policy pages that advertising platforms require."
+msgstr "نص جاهز ومنسّق لصفحات سياسة الشحن، الاستبدال، والدفع عند الاستلام المطلوبة في المنصات الإعلانية."
+
+#: patterns/thank-you-cod.php:14
+msgid "✓ Your order has been placed"
+msgstr "✓ تم تسجيل طلبك بنجاح"
+
+#: patterns/thank-you-cod.php:17
+msgid "Thank you, your order is now being reviewed"
+msgstr "شكرًا لك، طلبك الآن قيد المراجعة"
+
+#: patterns/thank-you-cod.php:20
+msgid "Please keep your phone available over the next few hours. Our confirmation team will contact you to arrange a suitable delivery time."
+msgstr "يرجى إبقاء هاتفك متاحًا خلال الساعات القادمة؛ سيتواصل معك فريق التأكيد لتحديد موعد الاستلام المناسب لك."
+
+#: patterns/thank-you-cod.php:30
+msgid "1. Confirmation call"
+msgstr "1. مكالمة التأكيد"
+
+#: patterns/thank-you-cod.php:33
+msgid "We call you to review the address and quantity and to avoid any delivery delay."
+msgstr "نتصل بك لمراجعة العنوان والكمية وتفادي أي تأخير في التوصيل."
+
+#: patterns/thank-you-cod.php:45
+msgid "2. Packing and shipping"
+msgstr "2. التغليف والشحن"
+
+#: patterns/thank-you-cod.php:48
+msgid "We prepare the shipment and hand it to the delivery company, and you receive a message with the arrival time."
+msgstr "نجهّز الشحنة ونسلّمها لشركة التوصيل، وتصلك رسالة بوقت الوصول."
+
+#: patterns/thank-you-cod.php:60
+msgid "3. Delivery and payment"
+msgstr "3. الاستلام والدفع"
+
+#: patterns/thank-you-cod.php:63
+msgid "You check the order in front of the courier and pay in cash on delivery."
+msgstr "تراجع الطلب أمام المندوب وتسدّد قيمته نقدًا عند التسليم."
+
+#: patterns/thank-you-cod.php:3
+msgctxt "Pattern title"
+msgid "Order confirmation page (fewer returns)"
+msgstr "صفحة تأكيد الطلب (تقليل المرتجعات)"
+
+#: patterns/thank-you-cod.php:6
+msgctxt "Pattern description"
+msgid "An order confirmation pattern that explains the three delivery steps to reduce returns in cash on delivery stores."
+msgstr "نمط صفحة تأكيد الطلب يشرح خطوات التوصيل الثلاث لتقليل نسبة المرتجعات في متاجر الدفع عند الاستلام."
+
+#: patterns/trust-badges-bar.php:25
+msgid "Cash on delivery"
+msgstr "الدفع عند الاستلام"
+
+#: patterns/trust-badges-bar.php:28
+msgid "Pay in cash when it arrives"
+msgstr "نقدًا وقت تسليم الشحنة"
+
+#: patterns/trust-badges-bar.php:47
+msgid "Inspect before accepting"
+msgstr "معاينة قبل الاستلام"
+
+#: patterns/trust-badges-bar.php:50
+msgid "Check the order with the courier"
+msgstr "راجع الطلب أمام المندوب"
+
+#: patterns/trust-badges-bar.php:69
+msgid "Fast door-to-door shipping"
+msgstr "شحن سريع لباب البيت"
+
+#: patterns/trust-badges-bar.php:72
+msgid "Within 24 to 72 working hours"
+msgstr "خلال 24 إلى 72 ساعة عمل"
+
+#: patterns/trust-badges-bar.php:91
+msgid "Flexible exchanges and returns"
+msgstr "استبدال واسترجاع مرن"
+
+#: patterns/trust-badges-bar.php:94
+msgid "With clear written terms"
+msgstr "بشروط واضحة ومكتوبة"
+
+#: patterns/trust-badges-bar.php:3
+msgctxt "Pattern title"
+msgid "Trust badges bar"
+msgstr "شريط شارات الثقة العربية"
+
+#: patterns/trust-badges-bar.php:6
+msgctxt "Pattern description"
+msgid "Four trust badges for cash on delivery stores, with local SVG icons that adapt to light, dark and custom theme colors."
+msgstr "أربع شارات ثقة لمتاجر الدفع عند الاستلام بأيقونات SVG محلية تتكيّف تلقائيًا مع ألوان القالب الفاتحة والداكنة والمخصّصة."
+
+#: patterns/whatsapp-reviews.php:16
+msgid "Customer experiences after delivery"
+msgstr "تجارب العملاء بعد الاستلام"
+
+#: patterns/whatsapp-reviews.php:19
+msgid "What customers say after receiving their order"
+msgstr "آراء عملاء بعد استلام الطلب"
+
+#: patterns/whatsapp-reviews.php:22
+msgid "Sample customer reviews. Replace them with real reviews and messages from your customers before publishing."
+msgstr "نماذج عرض لآراء العملاء بعد التجربة — استبدلها بتقييمات ورسائل عملائك الفعلية قبل النشر."
+
+#: patterns/whatsapp-reviews.php:34
+#: patterns/whatsapp-reviews.php:52
+#: patterns/whatsapp-reviews.php:70
+msgid "Rated 5 out of 5 stars"
+msgstr "تقييم 5 من 5 نجوم"
+
+#: patterns/whatsapp-reviews.php:37
+msgid "“The order arrived within two days and was packed very well. The texture is light and leaves no shine, so I ordered the two-bottle bundle.”"
+msgstr "«وصلني الطلب خلال يومين والتغليف كان محكمًا جدًا. القوام خفيف ولا يترك لمعانًا، لذلك طلبت باقة العبوتين.»"
+
+#: patterns/whatsapp-reviews.php:40
+#: patterns/whatsapp-reviews.php:76
+msgid "[Customer name · City]"
+msgstr "[اسم العميلة · المدينة]"
+
+#: patterns/whatsapp-reviews.php:40
+#: patterns/whatsapp-reviews.php:58
+#: patterns/whatsapp-reviews.php:76
+msgid "Sample customer review"
+msgstr "مثال رأي عميل"
+
+#: patterns/whatsapp-reviews.php:55
+msgid "“The best part was that they kept to the call and delivery times, and the shipment matched the specifications on the page.”"
+msgstr "«أفضل ما في التجربة هو الالتزام بموعد الاتصال والتسليم، واستلمت الشحنة بنفس المواصفات المذكورة في الصفحة.»"
+
+#: patterns/whatsapp-reviews.php:58
+msgid "[Customer name · Town]"
+msgstr "[اسم العميل · المدينة]"
+
+#: patterns/whatsapp-reviews.php:73
+msgid "“I started with one bottle to try it, and two weeks later I ordered the three-bottle bundle for the family. The follow-up is clear and the product quality is consistent.”"
+msgstr "«بدأت بعبوة واحدة للتجربة، وبعد أسبوعين طلبت باقة الثلاث عبوات للعائلة. المتابعة واضحة وجودة المنتج ثابتة.»"
+
+#: patterns/whatsapp-reviews.php:3
+msgctxt "Pattern title"
+msgid "Customer reviews and WhatsApp messages"
+msgstr "آراء العملاء ورسائل واتساب"
+
+#: patterns/whatsapp-reviews.php:6
+msgctxt "Pattern description"
+msgid "A customer reviews section styled like WhatsApp messages and confirmed purchases (replace with real reviews from your store)."
+msgstr "قسم تقييمات العملاء بأسلوب رسائل واتساب والمشتريات المؤكدة لتعزيز الثقة (يُستبدل بآراء عملاء متجرك الفعلية)."
+
+#: theme.json
+#: styles/01-void-beauty.json
+#: styles/02-hype-dark.json
+#: styles/03-vantage-tech.json
+#: styles/04-pure-warm.json
+#: styles/05-flash-crimson.json
+msgctxt "Color name"
+msgid "Base background"
+msgstr "الخلفية الأساسية"
+
+#: theme.json
+#: styles/01-void-beauty.json
+#: styles/02-hype-dark.json
+#: styles/03-vantage-tech.json
+#: styles/04-pure-warm.json
+#: styles/05-flash-crimson.json
+msgctxt "Color name"
+msgid "Card surface"
+msgstr "سطح البطاقات"
+
+#: theme.json
+#: styles/01-void-beauty.json
+#: styles/02-hype-dark.json
+#: styles/03-vantage-tech.json
+#: styles/04-pure-warm.json
+#: styles/05-flash-crimson.json
+msgctxt "Color name"
+msgid "Main text"
+msgstr "النص الأساسي"
+
+#: theme.json
+#: styles/01-void-beauty.json
+#: styles/02-hype-dark.json
+#: styles/03-vantage-tech.json
+#: styles/04-pure-warm.json
+#: styles/05-flash-crimson.json
+msgctxt "Color name"
+msgid "Secondary text"
+msgstr "النص الثانوي"
+
+#: theme.json
+#: styles/01-void-beauty.json
+#: styles/02-hype-dark.json
+#: styles/03-vantage-tech.json
+#: styles/04-pure-warm.json
+#: styles/05-flash-crimson.json
+msgctxt "Color name"
+msgid "Borders and dividers"
+msgstr "الحدود والفواصل"
+
+#: theme.json
+#: styles/01-void-beauty.json
+#: styles/02-hype-dark.json
+#: styles/03-vantage-tech.json
+#: styles/04-pure-warm.json
+#: styles/05-flash-crimson.json
+msgctxt "Color name"
+msgid "Primary color (order)"
+msgstr "اللون الأساسي (الطلب)"
+
+#: theme.json
+#: styles/01-void-beauty.json
+#: styles/02-hype-dark.json
+#: styles/03-vantage-tech.json
+#: styles/04-pure-warm.json
+#: styles/05-flash-crimson.json
+msgctxt "Color name"
+msgid "Primary color on hover"
+msgstr "اللون الأساسي عند التمرير"
+
+#: theme.json
+#: styles/01-void-beauty.json
+#: styles/02-hype-dark.json
+#: styles/03-vantage-tech.json
+#: styles/04-pure-warm.json
+#: styles/05-flash-crimson.json
+msgctxt "Color name"
+msgid "Soft accent"
+msgstr "لون التمييز الناعم"
+
+#: theme.json
+#: styles/01-void-beauty.json
+#: styles/02-hype-dark.json
+#: styles/03-vantage-tech.json
+#: styles/04-pure-warm.json
+#: styles/05-flash-crimson.json
+msgctxt "Color name"
+msgid "Sale and savings"
+msgstr "لون الخصم والتوفير"
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Soft card shadow"
+msgstr "ظل ناعم للبطاقات"
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Prominent offer shadow"
+msgstr "ظل بارز للعروض"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Extra small"
+msgstr "صغير جدًا"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Small"
+msgstr "صغير"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Medium"
+msgstr "متوسط"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Large"
+msgstr "كبير"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Spacious"
+msgstr "فسيح"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Full section"
+msgstr "قسم كامل"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr "صغير"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Regular"
+msgstr "عادي"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr "كبير"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Section heading"
+msgstr "عنوان قسم"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Main heading"
+msgstr "عنوان رئيسي"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Cairo"
+msgstr "القاهرة — Cairo"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Tajawal"
+msgstr "تجوّل — Tajawal"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "IBM Plex Sans Arabic"
+msgstr "آي بي إم العربي — IBM Plex Sans Arabic"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Store front page (full header and footer)"
+msgstr "واجهة المتجر (هيدر وفوتر كاملان)"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Single product landing page (no menus)"
+msgstr "صفحة هبوط لمنتج واحد (بدون قوائم)"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Checkout page (distraction-free)"
+msgstr "صفحة إتمام الطلب (بدون تشتيت)"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Advertorial"
+msgstr "مقال تسويقي (Advertorial)"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Full store header"
+msgstr "هيدر المتجر الكامل"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Landing page header (distraction-free)"
+msgstr "هيدر صفحة الهبوط (بدون تشتيت)"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Checkout page header"
+msgstr "هيدر صفحة إتمام الطلب"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Full store footer"
+msgstr "فوتر المتجر الكامل"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Minimal footer for landing and checkout pages"
+msgstr "فوتر مصغّر لصفحات الهبوط والدفع"
+
+#: styles/01-void-beauty.json
+msgctxt "Style variation name"
+msgid "Soft beauty"
+msgstr "تجميل ناعم"
+
+#: styles/02-hype-dark.json
+msgctxt "Style variation name"
+msgid "Luxury dark (fashion and watches)"
+msgstr "داكن فخم (أزياء وساعات)"
+
+#: styles/03-vantage-tech.json
+msgctxt "Style variation name"
+msgid "Tech blue (electronics)"
+msgstr "تقني أزرق (إلكترونيات)"
+
+#: styles/04-pure-warm.json
+msgctxt "Style variation name"
+msgid "Warm earth (perfume and decor)"
+msgstr "ترابي دافئ (عطور وديكور)"
+
+#: styles/05-flash-crimson.json
+msgctxt "Style variation name"
+msgid "Sale red (discounts)"
+msgstr "أحمر عروض (تخفيضات)"
+
+#: styles/blocks/section-accent.json
+msgctxt "Style variation name"
+msgid "Soft accent background"
+msgstr "خلفية تمييز ناعمة"
+
+#: styles/blocks/section-dark.json
+msgctxt "Style variation name"
+msgid "Prominent dark section"
+msgstr "قسم داكن بارز"
+
+#: styles/blocks/section-offer.json
+msgctxt "Style variation name"
+msgid "Featured offer box"
+msgstr "صندوق عرض مميز"
+
+#: styles/blocks/section-surface.json
+msgctxt "Style variation name"
+msgid "Soft surface"
+msgstr "سطح ناعم"
+
+#: styles/typography/cairo.json
+msgctxt "Style variation name"
+msgid "Cairo (default)"
+msgstr "خط القاهرة — Cairo (الافتراضي)"
+
+#: styles/typography/ibm-plex-arabic.json
+msgctxt "Style variation name"
+msgid "IBM Plex Sans Arabic (technical and structured)"
+msgstr "خط آي بي إم العربي (تقني ومنظم)"
+
+#: styles/typography/tajawal.json
+msgctxt "Style variation name"
+msgid "Tajawal (soft, for beauty and fashion)"
+msgstr "خط تجوّل (ناعم للتجميل والأزياء)"

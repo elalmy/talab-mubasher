@@ -1,19 +1,19 @@
 {
 	"$schema": "https://schemas.wp.org/trunk/theme.json",
 	"version": 3,
-	"title": "داكن فخم (أزياء وساعات)",
+	"title": "Luxury dark (fashion and watches)",
 	"settings": {
 		"color": {
 			"palette": [
-				{ "slug": "base", "name": "الخلفية الأساسية", "color": "#0C0C0E" },
-				{ "slug": "surface", "name": "سطح البطاقات", "color": "#16161A" },
-				{ "slug": "contrast", "name": "النص الأساسي", "color": "#F7F5F0" },
-				{ "slug": "muted", "name": "النص الثانوي", "color": "#B5B0A6" },
-				{ "slug": "border", "name": "الحدود والفواصل", "color": "#2A2A32" },
-				{ "slug": "primary", "name": "اللون الأساسي (الطلب)", "color": "#D4A74A" },
-				{ "slug": "primary-dark", "name": "اللون الأساسي عند التمرير", "color": "#E3BA65" },
-				{ "slug": "accent", "name": "لون التمييز الناعم", "color": "#262116" },
-				{ "slug": "sale", "name": "لون الخصم والتوفير", "color": "#F87171" }
+				{ "slug": "base", "name": "Base background", "color": "#0C0C0E" },
+				{ "slug": "surface", "name": "Card surface", "color": "#16161A" },
+				{ "slug": "contrast", "name": "Main text", "color": "#F7F5F0" },
+				{ "slug": "muted", "name": "Secondary text", "color": "#B5B0A6" },
+				{ "slug": "outline", "name": "Borders and dividers", "color": "#2A2A32" },
+				{ "slug": "primary", "name": "Primary color (order)", "color": "#D4A74A" },
+				{ "slug": "primary-dark", "name": "Primary color on hover", "color": "#E3BA65" },
+				{ "slug": "accent", "name": "Soft accent", "color": "#262116" },
+				{ "slug": "sale", "name": "Sale and savings", "color": "#F87171" }
 			]
 		}
 	},

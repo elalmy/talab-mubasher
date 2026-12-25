@@ -1,27 +1,41 @@
 <?php
 /**
- * Title: فوتر المتجر الكامل
+ * Title: Full store footer
  * Slug: talab-mubasher/hidden-footer-store
  * Inserter: no
  *
  * @package Talab_Mubasher
  */
 
-$talab_mubasher_privacy_url = function_exists( 'get_privacy_policy_url' ) ? get_privacy_policy_url() : '';
-if ( ! is_string( $talab_mubasher_privacy_url ) || '' === $talab_mubasher_privacy_url ) {
-	$talab_mubasher_privacy_url = home_url( '/privacy-policy/' );
+// Only link to policy pages that exist and are published.
+$talab_mubasher_policy_ids = array( (int) get_option( 'wp_page_for_privacy_policy' ) );
+
+if ( function_exists( 'wc_get_page_id' ) ) {
+	$talab_mubasher_policy_ids[] = (int) wc_get_page_id( 'refund_returns' );
+	$talab_mubasher_policy_ids[] = (int) wc_get_page_id( 'terms' );
 }
-$talab_mubasher_policies_url = home_url( '/policies/' );
+
+$talab_mubasher_policies_page = get_page_by_path( 'policies' );
+if ( $talab_mubasher_policies_page instanceof WP_Post ) {
+	$talab_mubasher_policy_ids[] = $talab_mubasher_policies_page->ID;
+}
+
+$talab_mubasher_policy_ids = array_filter(
+	array_unique( $talab_mubasher_policy_ids ),
+	static function ( $talab_mubasher_page_id ) {
+		return $talab_mubasher_page_id > 0 && 'publish' === get_post_status( $talab_mubasher_page_id );
+	}
+);
 ?>
-<!-- wp:group {"backgroundColor":"surface","style":{"border":{"top":{"color":"var:preset|color|border","width":"1px"}},"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40","right":"var:preset|spacing|40"}}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
-<div class="wp-block-group has-surface-background-color has-background" style="border-top-color:var(--wp--preset--color--border);border-top-width:1px;padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--40)">
+<!-- wp:group {"backgroundColor":"surface","style":{"border":{"top":{"color":"var:preset|color|outline","width":"1px"}},"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40","right":"var:preset|spacing|40"}}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
+<div class="wp-block-group has-surface-background-color has-background" style="border-top-color:var(--wp--preset--color--outline);border-top-width:1px;padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--40)">
 	<!-- wp:columns {"style":{"spacing":{"blockGap":{"top":"var:preset|spacing|40","left":"var:preset|spacing|50"}}}} -->
 	<div class="wp-block-columns">
 		<!-- wp:column {"width":"34%"} -->
 		<div class="wp-block-column" style="flex-basis:34%">
 			<!-- wp:site-title {"level":0} /-->
 			<!-- wp:paragraph {"textColor":"muted","fontSize":"small"} -->
-			<p class="has-muted-color has-text-color has-small-font-size"><?php echo esc_html__( 'متجر عربي لتوصيل المنتجات مباشرة إلى باب البيت مع خيار الدفع عند الاستلام.', 'talab-mubasher' ); ?></p>
+			<p class="has-muted-color has-text-color has-small-font-size"><?php echo esc_html__( 'A store that delivers products straight to your door, with cash on delivery available.', 'talab-mubasher' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->
@@ -29,61 +43,41 @@ $talab_mubasher_policies_url = home_url( '/policies/' );
 		<!-- wp:column {"width":"22%"} -->
 		<div class="wp-block-column" style="flex-basis:22%">
 			<!-- wp:heading {"level":3,"fontSize":"medium"} -->
-			<h3 class="wp-block-heading has-medium-font-size"><?php echo esc_html__( 'روابط سريعة', 'talab-mubasher' ); ?></h3>
+			<h3 class="wp-block-heading has-medium-font-size"><?php echo esc_html__( 'Quick links', 'talab-mubasher' ); ?></h3>
+			<!-- /wp:heading -->
+			<!-- wp:navigation {"overlayMenu":"never","ariaLabel":"<?php echo esc_attr__( 'Footer', 'talab-mubasher' ); ?>","fontSize":"small","layout":{"type":"flex","orientation":"vertical"}} /-->
+		</div>
+		<!-- /wp:column -->
+
+		<?php if ( ! empty( $talab_mubasher_policy_ids ) ) : ?>
+		<!-- wp:column {"width":"22%"} -->
+		<div class="wp-block-column" style="flex-basis:22%">
+			<!-- wp:heading {"level":3,"fontSize":"medium"} -->
+			<h3 class="wp-block-heading has-medium-font-size"><?php echo esc_html__( 'Policies', 'talab-mubasher' ); ?></h3>
 			<!-- /wp:heading -->
 			<!-- wp:list {"fontSize":"small"} -->
 			<ul class="wp-block-list has-small-font-size">
+				<?php foreach ( $talab_mubasher_policy_ids as $talab_mubasher_policy_id ) : ?>
 				<!-- wp:list-item -->
-				<li><a href="<?php echo esc_url( home_url( '/#order-bundles' ) ); ?>"><?php echo esc_html__( 'الباقات والعروض', 'talab-mubasher' ); ?></a></li>
+				<li><a href="<?php echo esc_url( get_permalink( $talab_mubasher_policy_id ) ); ?>"><?php echo esc_html( get_the_title( $talab_mubasher_policy_id ) ); ?></a></li>
 				<!-- /wp:list-item -->
-				<!-- wp:list-item -->
-				<li><a href="<?php echo esc_url( home_url( '/#featured-products' ) ); ?>"><?php echo esc_html__( 'المنتجات المتاحة', 'talab-mubasher' ); ?></a></li>
-				<!-- /wp:list-item -->
-				<!-- wp:list-item -->
-				<li><a href="<?php echo esc_url( home_url( '/#customer-reviews' ) ); ?>"><?php echo esc_html__( 'آراء العملاء', 'talab-mubasher' ); ?></a></li>
-				<!-- /wp:list-item -->
-				<!-- wp:list-item -->
-				<li><a href="<?php echo esc_url( home_url( '/#faq-cod' ) ); ?>"><?php echo esc_html__( 'الأسئلة الشائعة', 'talab-mubasher' ); ?></a></li>
-				<!-- /wp:list-item -->
+				<?php endforeach; ?>
 			</ul>
 			<!-- /wp:list -->
 		</div>
 		<!-- /wp:column -->
+		<?php endif; ?>
 
 		<!-- wp:column {"width":"22%"} -->
 		<div class="wp-block-column" style="flex-basis:22%">
 			<!-- wp:heading {"level":3,"fontSize":"medium"} -->
-			<h3 class="wp-block-heading has-medium-font-size"><?php echo esc_html__( 'السياسات', 'talab-mubasher' ); ?></h3>
-			<!-- /wp:heading -->
-			<!-- wp:list {"fontSize":"small"} -->
-			<ul class="wp-block-list has-small-font-size">
-				<!-- wp:list-item -->
-				<li><a href="<?php echo esc_url( $talab_mubasher_policies_url ); ?>"><?php echo esc_html__( 'سياسة الشحن والتوصيل', 'talab-mubasher' ); ?></a></li>
-				<!-- /wp:list-item -->
-				<!-- wp:list-item -->
-				<li><a href="<?php echo esc_url( $talab_mubasher_policies_url ); ?>"><?php echo esc_html__( 'سياسة الاستبدال والاسترجاع', 'talab-mubasher' ); ?></a></li>
-				<!-- /wp:list-item -->
-				<!-- wp:list-item -->
-				<li><a href="<?php echo esc_url( home_url( '/#faq-cod' ) ); ?>"><?php echo esc_html__( 'سياسة الدفع عند الاستلام', 'talab-mubasher' ); ?></a></li>
-				<!-- /wp:list-item -->
-				<!-- wp:list-item -->
-				<li><a href="<?php echo esc_url( $talab_mubasher_privacy_url ); ?>"><?php echo esc_html__( 'سياسة الخصوصية', 'talab-mubasher' ); ?></a></li>
-				<!-- /wp:list-item -->
-			</ul>
-			<!-- /wp:list -->
-		</div>
-		<!-- /wp:column -->
-
-		<!-- wp:column {"width":"22%"} -->
-		<div class="wp-block-column" style="flex-basis:22%">
-			<!-- wp:heading {"level":3,"fontSize":"medium"} -->
-			<h3 class="wp-block-heading has-medium-font-size"><?php echo esc_html__( 'خدمة العملاء', 'talab-mubasher' ); ?></h3>
+			<h3 class="wp-block-heading has-medium-font-size"><?php echo esc_html__( 'Customer service', 'talab-mubasher' ); ?></h3>
 			<!-- /wp:heading -->
 			<!-- wp:paragraph {"textColor":"muted","fontSize":"small"} -->
-			<p class="has-muted-color has-text-color has-small-font-size"><?php echo esc_html__( 'تواصل معنا خلال ساعات العمل الرسمية لتأكيد الطلبات والاستفسارات.', 'talab-mubasher' ); ?></p>
+			<p class="has-muted-color has-text-color has-small-font-size"><?php echo esc_html__( 'Contact us during working hours to confirm orders and ask questions.', 'talab-mubasher' ); ?></p>
 			<!-- /wp:paragraph -->
 			<!-- wp:paragraph {"fontSize":"small"} -->
-			<p class="has-small-font-size"><strong><?php echo esc_html__( 'الدفع عند الاستلام · شحن لجميع المحافظات', 'talab-mubasher' ); ?></strong></p>
+			<p class="has-small-font-size"><strong><?php echo esc_html__( 'Cash on delivery · Nationwide shipping', 'talab-mubasher' ); ?></strong></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->
@@ -103,13 +97,13 @@ $talab_mubasher_policies_url = home_url( '/policies/' );
 			<!-- /wp:paragraph -->
 			<!-- wp:site-title {"level":0,"isLink":false,"fontSize":"small"} /-->
 			<!-- wp:paragraph {"fontSize":"small"} -->
-			<p class="has-small-font-size"><?php echo esc_html__( '· جميع الحقوق محفوظة.', 'talab-mubasher' ); ?></p>
+			<p class="has-small-font-size"><?php echo esc_html__( '· All rights reserved.', 'talab-mubasher' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:group -->
 
 		<!-- wp:paragraph {"fontSize":"small"} -->
-		<p class="has-small-font-size"><a href="<?php echo esc_url( 'https://ahmed-abdelhamed.com/talab-mubasher/' ); ?>" rel="noopener"><?php echo esc_html__( 'مصمّم بقالب طلب مباشر', 'talab-mubasher' ); ?></a></p>
+		<p class="has-small-font-size"><a href="<?php echo esc_url( 'https://ahmed-abdelhamed.com/talab-mubasher/' ); ?>" rel="noopener"><?php echo esc_html__( 'Designed with the Talab Mubasher theme', 'talab-mubasher' ); ?></a></p>
 		<!-- /wp:paragraph -->
 	</div>
 	<!-- /wp:group -->

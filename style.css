@@ -3,11 +3,11 @@ Theme Name: Talab Mubasher
 Theme URI: https://ahmed-abdelhamed.com/talab-mubasher/
 Author: Ahmed Abdelhamed
 Author URI: https://ahmed-abdelhamed.com/
-Description: قالب بلوكات عربي أصيل (Full Site Editing) لمتاجر الدفع عند الاستلام وصفحات هبوط المنتج الواحد على WooCommerce، من تطوير أحمد عبد الحميد. خفيف وسريع على الموبايل، يضم 4 قوالب صفحات جاهزة بضغطة، ومكتبة أنماط عربية للبيع والتحويل، و6 تنسيقات ألوان، و3 خطوط عربية مدمجة محليًا بدون طلبات خارجية.
+Description: A lightweight block theme (Full Site Editing) for cash on delivery stores and single-product landing pages on WooCommerce. Built right-to-left first for Arabic stores, with an Arabic translation included. It offers full landing page patterns, sales and trust sections, 6 color schemes and 3 locally hosted Arabic fonts with no external requests.
 Requires at least: 6.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Version: 1.0.1
+Version: 1.0.2
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: talab-mubasher
@@ -188,7 +188,7 @@ p.is-style-price-compare,
 	flex-shrink: 0;
 	border-radius: 12px;
 	background-color: var(--wp--preset--color--accent);
-	border: 1px solid var(--wp--preset--color--border);
+	border: 1px solid var(--wp--preset--color--outline);
 	display: inline-flex;
 	align-items: center;
 	justify-content: center;
@@ -240,7 +240,7 @@ p.is-style-price-compare,
 	overflow-x: auto;
 	-webkit-overflow-scrolling: touch;
 	border-radius: 14px;
-	border: 1px solid var(--wp--preset--color--border);
+	border: 1px solid var(--wp--preset--color--outline);
 }
 
 .wp-block-table table {
@@ -251,14 +251,14 @@ p.is-style-price-compare,
 
 .wp-block-table thead {
 	background-color: var(--wp--preset--color--surface);
-	border-bottom: 1px solid var(--wp--preset--color--border);
+	border-bottom: 1px solid var(--wp--preset--color--outline);
 }
 
 .wp-block-table th,
 .wp-block-table td {
 	padding: 0.85rem 1rem;
 	text-align: start;
-	border-bottom: 1px solid var(--wp--preset--color--border);
+	border-bottom: 1px solid var(--wp--preset--color--outline);
 }
 
 .wp-block-table tbody tr:last-child td {

@@ -12,8 +12,8 @@
 	}
 
 	var labels = window.talabMubasherMarquee || {
-		pause: 'إيقاف حركة شريط الإعلانات',
-		play: 'تشغيل حركة شريط الإعلانات',
+		pause: 'Pause the announcement bar',
+		play: 'Play the announcement bar',
 	};
 
 	marquees.forEach( function ( bar ) {

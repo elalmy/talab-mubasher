@@ -1,9 +1,9 @@
 <?php
 /**
- * Title: شريط إعلانات علوي متحرك
+ * Title: Moving top announcement bar
  * Slug: talab-mubasher/announcement-bar
  * Categories: talab-mubasher-store
- * Description: شريط عروض متحرك بـ CSS خالص بدون JavaScript لإبراز الشحن المجاني والدفع عند الاستلام.
+ * Description: A pure CSS moving offers bar that highlights free shipping and cash on delivery.
  *
  * @package Talab_Mubasher
  */
@@ -15,19 +15,19 @@
 		<!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap"}} -->
 		<div class="wp-block-group">
 			<!-- wp:paragraph {"fontSize":"small"} -->
-			<p class="has-small-font-size"><?php echo esc_html__( 'خصم خاص على باقة القطعتين لفترة محدودة', 'talab-mubasher' ); ?></p>
+			<p class="has-small-font-size"><?php echo esc_html__( 'Special discount on the two-piece bundle for a limited time', 'talab-mubasher' ); ?></p>
 			<!-- /wp:paragraph -->
 			<!-- wp:paragraph {"fontSize":"small"} -->
 			<p class="has-small-font-size">•</p>
 			<!-- /wp:paragraph -->
 			<!-- wp:paragraph {"fontSize":"small"} -->
-			<p class="has-small-font-size"><?php echo esc_html__( 'شحن مجاني للباقات الموفّرة', 'talab-mubasher' ); ?></p>
+			<p class="has-small-font-size"><?php echo esc_html__( 'Free shipping on value bundles', 'talab-mubasher' ); ?></p>
 			<!-- /wp:paragraph -->
 			<!-- wp:paragraph {"fontSize":"small"} -->
 			<p class="has-small-font-size">•</p>
 			<!-- /wp:paragraph -->
 			<!-- wp:paragraph {"fontSize":"small"} -->
-			<p class="has-small-font-size"><?php echo esc_html__( 'توصيل خلال 24 إلى 72 ساعة', 'talab-mubasher' ); ?></p>
+			<p class="has-small-font-size"><?php echo esc_html__( 'Delivery within 24 to 72 hours', 'talab-mubasher' ); ?></p>
 			<!-- /wp:paragraph -->
 			<!-- wp:paragraph {"fontSize":"small"} -->
 			<p class="has-small-font-size">•</p>
@@ -38,19 +38,19 @@
 		<!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap"}} -->
 		<div class="wp-block-group">
 			<!-- wp:paragraph {"fontSize":"small"} -->
-			<p class="has-small-font-size"><?php echo esc_html__( 'خصم خاص على باقة القطعتين لفترة محدودة', 'talab-mubasher' ); ?></p>
+			<p class="has-small-font-size"><?php echo esc_html__( 'Special discount on the two-piece bundle for a limited time', 'talab-mubasher' ); ?></p>
 			<!-- /wp:paragraph -->
 			<!-- wp:paragraph {"fontSize":"small"} -->
 			<p class="has-small-font-size">•</p>
 			<!-- /wp:paragraph -->
 			<!-- wp:paragraph {"fontSize":"small"} -->
-			<p class="has-small-font-size"><?php echo esc_html__( 'شحن مجاني للباقات الموفّرة', 'talab-mubasher' ); ?></p>
+			<p class="has-small-font-size"><?php echo esc_html__( 'Free shipping on value bundles', 'talab-mubasher' ); ?></p>
 			<!-- /wp:paragraph -->
 			<!-- wp:paragraph {"fontSize":"small"} -->
 			<p class="has-small-font-size">•</p>
 			<!-- /wp:paragraph -->
 			<!-- wp:paragraph {"fontSize":"small"} -->
-			<p class="has-small-font-size"><?php echo esc_html__( 'توصيل خلال 24 إلى 72 ساعة', 'talab-mubasher' ); ?></p>
+			<p class="has-small-font-size"><?php echo esc_html__( 'Delivery within 24 to 72 hours', 'talab-mubasher' ); ?></p>
 			<!-- /wp:paragraph -->
 			<!-- wp:paragraph {"fontSize":"small"} -->
 			<p class="has-small-font-size">•</p>

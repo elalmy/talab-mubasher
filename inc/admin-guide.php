@@ -1,9 +1,9 @@
 <?php
 /**
- * Talab Mubasher — Optional Theme Quick-Start Guide (Appearance -> طلب مباشر)
+ * Talab Mubasher — Optional Theme Quick-Start Guide (Appearance > Talab Mubasher)
  *
  * Handbook-compliant: no automatic redirect on activation, no intrusive admin notices,
- * no upsells or plugin territory. Only accessible when the user opens Appearance > طلب مباشر.
+ * no upsells or plugin territory. Only accessible when the user opens Appearance > Talab Mubasher.
  *
  * @package Talab_Mubasher
  * @since   1.0.0
@@ -15,14 +15,14 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 if ( ! function_exists( 'talab_mubasher_register_guide_page' ) ) {
 	/**
-	 * Registers the optional Arabic quick-start page under Appearance.
+	 * Registers the optional quick-start page under Appearance.
 	 *
 	 * @since 1.0.0
 	 */
 	function talab_mubasher_register_guide_page() {
 		add_theme_page(
-			__( 'دليل قالب طلب مباشر', 'talab-mubasher' ),
-			__( 'طلب مباشر', 'talab-mubasher' ),
+			__( 'Talab Mubasher theme guide', 'talab-mubasher' ),
+			__( 'Talab Mubasher', 'talab-mubasher' ),
 			'edit_theme_options',
 			'talab-mubasher-guide',
 			'talab_mubasher_render_guide_page'
@@ -33,7 +33,7 @@ add_action( 'admin_menu', 'talab_mubasher_register_guide_page' );
 
 if ( ! function_exists( 'talab_mubasher_enqueue_admin_guide_css' ) ) {
 	/**
-	 * Loads the guide stylesheet strictly on Appearance -> طلب مباشر.
+	 * Loads the guide stylesheet strictly on Appearance > Talab Mubasher.
 	 *
 	 * @since 1.0.0
 	 *
@@ -59,7 +59,7 @@ add_action( 'admin_enqueue_scripts', 'talab_mubasher_enqueue_admin_guide_css' );
 
 if ( ! function_exists( 'talab_mubasher_render_guide_page' ) ) {
 	/**
-	 * Renders the clean Arabic quick-start guide in wp-admin.
+	 * Renders the quick-start guide in wp-admin.
 	 *
 	 * @since 1.0.0
 	 */
@@ -77,62 +77,62 @@ if ( ! function_exists( 'talab_mubasher_render_guide_page' ) ) {
 		<div class="wrap tm-guide-wrap">
 			<div class="tm-guide-card">
 				<div class="tm-guide-hero__head">
-					<h1><?php echo esc_html__( 'دليل البدء السريع لقالب طلب مباشر', 'talab-mubasher' ); ?></h1>
+					<h1><?php echo esc_html__( 'Talab Mubasher quick-start guide', 'talab-mubasher' ); ?></h1>
 					<span class="tm-guide-version">
 						<?php
 						printf(
 							/* translators: %s: Theme version number. */
-							esc_html__( 'الإصدار %s', 'talab-mubasher' ),
+							esc_html__( 'Version %s', 'talab-mubasher' ),
 							esc_html( is_string( $theme_version ) ? $theme_version : '1.0.0' )
 						);
 						?>
 					</span>
 				</div>
 				<p class="tm-guide-lead">
-					<?php echo esc_html__( 'كل إعدادات الألوان والخطوط والهيدر والفوتر وقوالب WooCommerce تُدار مباشرة من محرر الموقع (Site Editor) بدون بُناة صفحات إضافية.', 'talab-mubasher' ); ?>
+					<?php echo esc_html__( 'All colors, fonts, headers, footers and WooCommerce templates are managed in the Site Editor, with no extra page builders.', 'talab-mubasher' ); ?>
 				</p>
 				<div class="tm-guide-actions">
-					<a class="button button-primary button-hero" href="<?php echo esc_url( $new_page_url ); ?>"><?php echo esc_html__( 'إنشاء صفحة هبوط جديدة', 'talab-mubasher' ); ?></a>
-					<a class="button button-secondary button-hero" href="<?php echo esc_url( $styles_url ); ?>"><?php echo esc_html__( 'الألوان والخطوط العربية', 'talab-mubasher' ); ?></a>
-					<a class="button button-secondary button-hero" href="<?php echo esc_url( $site_editor_url ); ?>"><?php echo esc_html__( 'فتح محرر الموقع', 'talab-mubasher' ); ?></a>
-					<a class="button button-secondary button-hero" href="<?php echo esc_url( $templates_url ); ?>"><?php echo esc_html__( 'قوالب المتجر والـ Checkout', 'talab-mubasher' ); ?></a>
+					<a class="button button-primary button-hero" href="<?php echo esc_url( $new_page_url ); ?>"><?php echo esc_html__( 'Create a new landing page', 'talab-mubasher' ); ?></a>
+					<a class="button button-secondary button-hero" href="<?php echo esc_url( $styles_url ); ?>"><?php echo esc_html__( 'Arabic colors and fonts', 'talab-mubasher' ); ?></a>
+					<a class="button button-secondary button-hero" href="<?php echo esc_url( $site_editor_url ); ?>"><?php echo esc_html__( 'Open the Site Editor', 'talab-mubasher' ); ?></a>
+					<a class="button button-secondary button-hero" href="<?php echo esc_url( $templates_url ); ?>"><?php echo esc_html__( 'Store and checkout templates', 'talab-mubasher' ); ?></a>
 				</div>
 			</div>
 
 			<div class="tm-guide-notice">
-				<strong><?php echo esc_html__( 'تنبيه مهم قبل الإطلاق:', 'talab-mubasher' ); ?></strong>
-				<?php echo esc_html__( 'الأسعار وآراء العملاء ونصوص السياسات داخل الأنماط الجاهزة هي أمثلة توضيحية فقط — احرص على استبدالها ببيانات متجرك الفعلية، وإدراج بلوك WooCommerce Checkout أو شورت كود إضافة الدفع عند الاستلام داخل «صندوق الطلب المباشر».', 'talab-mubasher' ); ?>
+				<strong><?php echo esc_html__( 'Important before you launch:', 'talab-mubasher' ); ?></strong>
+				<?php echo esc_html__( 'The prices, customer reviews and policy texts in the patterns are examples only. Replace them with your real store details, and add the WooCommerce Checkout block or the shortcode of your cash on delivery plugin inside the “Direct order box”.', 'talab-mubasher' ); ?>
 			</div>
 
 			<div class="tm-guide-grid">
 				<div class="tm-guide-step">
-					<h2><?php echo esc_html__( '1. أنشئ صفحة هبوط في دقيقة', 'talab-mubasher' ); ?></h2>
+					<h2><?php echo esc_html__( '1. Create a landing page in a minute', 'talab-mubasher' ); ?></h2>
 					<p>
-						<?php echo esc_html__( 'عند الضغط على «إضافة صفحة جديدة» ستظهر لك 4 قوالب كاملة (تجميل، إلكترونيات، أزياء، مقال تسويقي). اختر القالب المناسب، ثم بدّل قالب الصفحة من الشريط الجانبي إلى «صفحة هبوط لمنتج واحد (بدون قوائم)».', 'talab-mubasher' ); ?>
+						<?php echo esc_html__( 'When you add a new page you can choose from 5 full page patterns (store front page, beauty, electronics, fashion, advertorial). Pick one, then switch the page template in the sidebar to “Single product landing page (no menus)”, or to “Store front page (full header and footer)” for your home page. To use a page as your home page, select it under Settings > Reading.', 'talab-mubasher' ); ?>
 					</p>
 				</div>
 
 				<div class="tm-guide-step">
-					<h2><?php echo esc_html__( '2. بدّل الألوان والخط العربي', 'talab-mubasher' ); ?></h2>
+					<h2><?php echo esc_html__( '2. Change the colors and the Arabic font', 'talab-mubasher' ); ?></h2>
 					<p>
-						<?php echo esc_html__( 'من محرر الموقع ← الأنماط (Styles)، يمكنك الاختيار بين 6 تنسيقات ألوان (بينها الوضع الداكن) و3 خطوط عربية محلية (Cairo وTajawal وIBM Plex Sans Arabic) دون تحميل خطوط خارجية.', 'talab-mubasher' ); ?>
+						<?php echo esc_html__( 'In the Site Editor, open Styles to choose from 6 color schemes (including a dark one) and 3 locally hosted Arabic fonts (Cairo, Tajawal and IBM Plex Sans Arabic), with no external font requests.', 'talab-mubasher' ); ?>
 					</p>
 				</div>
 
 				<div class="tm-guide-step">
-					<h2><?php echo esc_html__( '3. اربط صفحة الدفع والسياسات', 'talab-mubasher' ); ?></h2>
+					<h2><?php echo esc_html__( '3. Connect your checkout and policy pages', 'talab-mubasher' ); ?></h2>
 					<p>
-						<?php echo esc_html__( 'على أي صفحة دفع في متجرك (حتى لو كان رابطها بالعربية)، يمكنك اختيار قالب «صفحة إتمام الطلب (بدون تشتيت)». كما يتضمن القالب نمطًا جاهزًا لسياسات الشحن والاستبدال ونمطًا لصفحة تأكيد الطلب.', 'talab-mubasher' ); ?>
+						<?php echo esc_html__( 'You can choose the “Checkout page (distraction-free)” template for any checkout page, even if its URL is in Arabic. The theme also includes a ready-made pattern for shipping and returns policies and one for the order confirmation page.', 'talab-mubasher' ); ?>
 					</p>
 				</div>
 			</div>
 
 			<div class="tm-guide-footer">
 				<p>
-					<?php echo esc_html__( 'للمزيد من الأمثلة والتحديثات الخاصة بقالب طلب مباشر، يمكنك زيارة صفحة التوثيق الرسمية.', 'talab-mubasher' ); ?>
+					<?php echo esc_html__( 'For more examples and updates about Talab Mubasher, visit the official documentation page.', 'talab-mubasher' ); ?>
 				</p>
 				<a class="button button-secondary" href="<?php echo esc_url( 'https://ahmed-abdelhamed.com/talab-mubasher/' ); ?>" target="_blank" rel="noopener noreferrer">
-					<?php echo esc_html__( 'صفحة التوثيق والشرح', 'talab-mubasher' ); ?>
+					<?php echo esc_html__( 'Documentation', 'talab-mubasher' ); ?>
 				</a>
 			</div>
 		</div>

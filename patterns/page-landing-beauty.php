@@ -1,12 +1,12 @@
 <?php
 /**
- * Title: صفحة هبوط كاملة — التجميل والعناية
+ * Title: Full landing page: Beauty and care
  * Slug: talab-mubasher/page-landing-beauty
  * Categories: talab-mubasher-landing
  * Block Types: core/post-content
  * Post Types: page
  * Viewport width: 1280
- * Description: صفحة هبوط متكاملة لمنتج عناية وتجميل: هيرو، شارات ثقة، فوائد، مقارنة، باقات توفير، آراء واتساب، أسئلة شائعة، وصندوق الطلب.
+ * Description: A complete landing page for a beauty or care product: hero, trust badges, benefits, comparison, value bundles, WhatsApp-style reviews, FAQ and order box.
  *
  * @package Talab_Mubasher
  */

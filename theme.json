@@ -11,47 +11,47 @@
 			"palette": [
 				{
 					"slug": "base",
-					"name": "الخلفية الأساسية",
+					"name": "Base background",
 					"color": "#FFFFFF"
 				},
 				{
 					"slug": "surface",
-					"name": "سطح البطاقات",
+					"name": "Card surface",
 					"color": "#F5F7F6"
 				},
 				{
 					"slug": "contrast",
-					"name": "النص الأساسي",
+					"name": "Main text",
 					"color": "#111815"
 				},
 				{
 					"slug": "muted",
-					"name": "النص الثانوي",
+					"name": "Secondary text",
 					"color": "#4B5953"
 				},
 				{
-					"slug": "border",
-					"name": "الحدود والفواصل",
+					"slug": "outline",
+					"name": "Borders and dividers",
 					"color": "#DCE4E0"
 				},
 				{
 					"slug": "primary",
-					"name": "اللون الأساسي (الطلب)",
+					"name": "Primary color (order)",
 					"color": "#0F6E43"
 				},
 				{
 					"slug": "primary-dark",
-					"name": "اللون الأساسي عند التمرير",
+					"name": "Primary color on hover",
 					"color": "#0A5231"
 				},
 				{
 					"slug": "accent",
-					"name": "لون التمييز الناعم",
+					"name": "Soft accent",
 					"color": "#E8F5EE"
 				},
 				{
 					"slug": "sale",
-					"name": "لون الخصم والتوفير",
+					"name": "Sale and savings",
 					"color": "#C62828"
 				}
 			]
@@ -64,12 +64,12 @@
 			"defaultPresets": false,
 			"presets": [
 				{
-					"name": "ظل ناعم للبطاقات",
+					"name": "Soft card shadow",
 					"slug": "card",
 					"shadow": "0 8px 24px -12px rgba(17, 24, 21, 0.12)"
 				},
 				{
-					"name": "ظل بارز للعروض",
+					"name": "Prominent offer shadow",
 					"slug": "elevated",
 					"shadow": "0 18px 42px -18px rgba(17, 24, 21, 0.18)"
 				}
@@ -78,12 +78,12 @@
 		"spacing": {
 			"defaultSpacingSizes": false,
 			"spacingSizes": [
-				{ "slug": "20", "size": "0.5rem", "name": "صغير جدًا" },
-				{ "slug": "30", "size": "0.875rem", "name": "صغير" },
-				{ "slug": "40", "size": "1.25rem", "name": "متوسط" },
-				{ "slug": "50", "size": "clamp(1.5rem, 3vw, 2.25rem)", "name": "كبير" },
-				{ "slug": "60", "size": "clamp(2.25rem, 5vw, 3.5rem)", "name": "فسيح" },
-				{ "slug": "70", "size": "clamp(3rem, 7vw, 5rem)", "name": "قسم كامل" }
+				{ "slug": "20", "size": "0.5rem", "name": "Extra small" },
+				{ "slug": "30", "size": "0.875rem", "name": "Small" },
+				{ "slug": "40", "size": "1.25rem", "name": "Medium" },
+				{ "slug": "50", "size": "clamp(1.5rem, 3vw, 2.25rem)", "name": "Large" },
+				{ "slug": "60", "size": "clamp(2.25rem, 5vw, 3.5rem)", "name": "Spacious" },
+				{ "slug": "70", "size": "clamp(3rem, 7vw, 5rem)", "name": "Full section" }
 			],
 			"units": [ "px", "em", "rem", "vh", "vw", "%" ]
 		},
@@ -93,7 +93,7 @@
 			"fontFamilies": [
 				{
 					"fontFamily": "\"Cairo\", system-ui, -apple-system, \"Segoe UI\", Tahoma, sans-serif",
-					"name": "القاهرة — Cairo",
+					"name": "Cairo",
 					"slug": "cairo",
 					"fontFace": [
 						{
@@ -116,7 +116,7 @@
 				},
 				{
 					"fontFamily": "\"Tajawal\", system-ui, -apple-system, \"Segoe UI\", Tahoma, sans-serif",
-					"name": "تجوّل — Tajawal",
+					"name": "Tajawal",
 					"slug": "tajawal",
 					"fontFace": [
 						{
@@ -187,7 +187,7 @@
 				},
 				{
 					"fontFamily": "\"IBM Plex Sans Arabic\", system-ui, -apple-system, \"Segoe UI\", Tahoma, sans-serif",
-					"name": "آي بي إم العربي — IBM Plex Sans Arabic",
+					"name": "IBM Plex Sans Arabic",
 					"slug": "ibm-plex-arabic",
 					"fontFace": [
 						{
@@ -260,31 +260,31 @@
 			"fontSizes": [
 				{
 					"slug": "small",
-					"name": "صغير",
+					"name": "Small",
 					"size": "0.875rem",
 					"fluid": false
 				},
 				{
 					"slug": "medium",
-					"name": "عادي",
+					"name": "Regular",
 					"size": "1.02rem",
 					"fluid": { "min": "0.95rem", "max": "1.05rem" }
 				},
 				{
 					"slug": "large",
-					"name": "كبير",
+					"name": "Large",
 					"size": "1.3rem",
 					"fluid": { "min": "1.15rem", "max": "1.35rem" }
 				},
 				{
 					"slug": "x-large",
-					"name": "عنوان قسم",
+					"name": "Section heading",
 					"size": "1.85rem",
 					"fluid": { "min": "1.45rem", "max": "2rem" }
 				},
 				{
 					"slug": "xx-large",
-					"name": "عنوان رئيسي",
+					"name": "Main heading",
 					"size": "2.6rem",
 					"fluid": { "min": "1.85rem", "max": "2.75rem" }
 				}
@@ -407,7 +407,7 @@
 			},
 			"core/separator": {
 				"color": {
-					"text": "var(--wp--preset--color--border)"
+					"text": "var(--wp--preset--color--outline)"
 				}
 			}
 		}
@@ -415,44 +415,49 @@
 	"templateParts": [
 		{
 			"name": "header",
-			"title": "هيدر المتجر الكامل",
+			"title": "Full store header",
 			"area": "header"
 		},
 		{
 			"name": "header-landing",
-			"title": "هيدر صفحة الهبوط (بدون تشتيت)",
+			"title": "Landing page header (distraction-free)",
 			"area": "header"
 		},
 		{
 			"name": "header-checkout",
-			"title": "هيدر صفحة إتمام الطلب",
+			"title": "Checkout page header",
 			"area": "header"
 		},
 		{
 			"name": "footer",
-			"title": "فوتر المتجر الكامل",
+			"title": "Full store footer",
 			"area": "footer"
 		},
 		{
 			"name": "footer-minimal",
-			"title": "فوتر مصغّر لصفحات الهبوط والدفع",
+			"title": "Minimal footer for landing and checkout pages",
 			"area": "footer"
 		}
 	],
 	"customTemplates": [
 		{
+			"name": "page-storefront",
+			"title": "Store front page (full header and footer)",
+			"postTypes": [ "page" ]
+		},
+		{
 			"name": "page-landing-product",
-			"title": "صفحة هبوط لمنتج واحد (بدون قوائم)",
+			"title": "Single product landing page (no menus)",
 			"postTypes": [ "page" ]
 		},
 		{
 			"name": "page-checkout",
-			"title": "صفحة إتمام الطلب (بدون تشتيت)",
+			"title": "Checkout page (distraction-free)",
 			"postTypes": [ "page" ]
 		},
 		{
 			"name": "page-advertorial",
-			"title": "مقال تسويقي (Advertorial)",
+			"title": "Advertorial",
 			"postTypes": [ "page", "post" ]
 		}
 	]

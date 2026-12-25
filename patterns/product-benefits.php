@@ -1,9 +1,9 @@
 <?php
 /**
- * Title: قسم مميزات وفوائد المنتج
+ * Title: Product features and benefits section
  * Slug: talab-mubasher/product-benefits
  * Categories: talab-mubasher-conversion
- * Description: أربع بطاقات واضحة لشرح الفوائد العملية للمنتج قبل عرض الأسعار والباقات.
+ * Description: Four clear cards that explain the practical benefits of the product before the prices and bundles.
  *
  * @package Talab_Mubasher
  */
@@ -13,10 +13,10 @@
 	<!-- wp:group {"style":{"spacing":{"margin":{"bottom":"var:preset|spacing|50"}}},"layout":{"type":"constrained","contentSize":"680px"}} -->
 	<div class="wp-block-group" style="margin-bottom:var(--wp--preset--spacing--50)">
 		<!-- wp:heading {"textAlign":"center","level":2} -->
-		<h2 class="wp-block-heading has-text-align-center"><?php echo esc_html__( 'لماذا يختار العملاء هذا السيروم؟', 'talab-mubasher' ); ?></h2>
+		<h2 class="wp-block-heading has-text-align-center"><?php echo esc_html__( 'Why do customers choose this serum?', 'talab-mubasher' ); ?></h2>
 		<!-- /wp:heading -->
 		<!-- wp:paragraph {"align":"center","textColor":"muted"} -->
-		<p class="has-text-align-center has-muted-color has-text-color"><?php echo esc_html__( 'أربع تفاصيل عملية تميّز التركيبة وطريقة الاستخدام اليومي.', 'talab-mubasher' ); ?></p>
+		<p class="has-text-align-center has-muted-color has-text-color"><?php echo esc_html__( 'Four practical details that set the formula and its daily use apart.', 'talab-mubasher' ); ?></p>
 		<!-- /wp:paragraph -->
 	</div>
 	<!-- /wp:group -->
@@ -25,16 +25,16 @@
 	<div class="wp-block-columns">
 		<!-- wp:column -->
 		<div class="wp-block-column">
-			<!-- wp:group {"backgroundColor":"surface","style":{"border":{"color":"var:preset|color|border","width":"1px","radius":"16px"},"spacing":{"padding":{"top":"var:preset|spacing|40","right":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40"}}},"layout":{"type":"constrained"}} -->
-			<div class="wp-block-group has-border-color has-surface-background-color has-background" style="border-color:var(--wp--preset--color--border);border-width:1px;border-radius:16px;padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--40)">
+			<!-- wp:group {"backgroundColor":"surface","style":{"border":{"color":"var:preset|color|outline","width":"1px","radius":"16px"},"spacing":{"padding":{"top":"var:preset|spacing|40","right":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40"}}},"layout":{"type":"constrained"}} -->
+			<div class="wp-block-group has-border-color has-surface-background-color has-background" style="border-color:var(--wp--preset--color--outline);border-width:1px;border-radius:16px;padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--40)">
 				<!-- wp:paragraph {"className":"is-style-badge-soft","fontSize":"small"} -->
 				<p class="is-style-badge-soft has-small-font-size">01</p>
 				<!-- /wp:paragraph -->
 				<!-- wp:heading {"level":3,"fontSize":"large"} -->
-				<h3 class="wp-block-heading has-large-font-size"><?php echo esc_html__( 'قوام خفيف وسريع الامتصاص', 'talab-mubasher' ); ?></h3>
+				<h3 class="wp-block-heading has-large-font-size"><?php echo esc_html__( 'Light, fast-absorbing texture', 'talab-mubasher' ); ?></h3>
 				<!-- /wp:heading -->
 				<!-- wp:paragraph {"textColor":"muted","fontSize":"small"} -->
-				<p class="has-muted-color has-text-color has-small-font-size"><?php echo esc_html__( 'يمتصّ خلال أقل من دقيقة ولا يترك طبقة لامعة، فيسهل استخدامه صباحًا قبل الخروج أو تحت واقي الشمس.', 'talab-mubasher' ); ?></p>
+				<p class="has-muted-color has-text-color has-small-font-size"><?php echo esc_html__( 'Absorbs in less than a minute with no shiny layer, so it is easy to use in the morning before going out or under sunscreen.', 'talab-mubasher' ); ?></p>
 				<!-- /wp:paragraph -->
 			</div>
 			<!-- /wp:group -->
@@ -43,16 +43,16 @@
 
 		<!-- wp:column -->
 		<div class="wp-block-column">
-			<!-- wp:group {"backgroundColor":"surface","style":{"border":{"color":"var:preset|color|border","width":"1px","radius":"16px"},"spacing":{"padding":{"top":"var:preset|spacing|40","right":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40"}}},"layout":{"type":"constrained"}} -->
-			<div class="wp-block-group has-border-color has-surface-background-color has-background" style="border-color:var(--wp--preset--color--border);border-width:1px;border-radius:16px;padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--40)">
+			<!-- wp:group {"backgroundColor":"surface","style":{"border":{"color":"var:preset|color|outline","width":"1px","radius":"16px"},"spacing":{"padding":{"top":"var:preset|spacing|40","right":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40"}}},"layout":{"type":"constrained"}} -->
+			<div class="wp-block-group has-border-color has-surface-background-color has-background" style="border-color:var(--wp--preset--color--outline);border-width:1px;border-radius:16px;padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--40)">
 				<!-- wp:paragraph {"className":"is-style-badge-soft","fontSize":"small"} -->
 				<p class="is-style-badge-soft has-small-font-size">02</p>
 				<!-- /wp:paragraph -->
 				<!-- wp:heading {"level":3,"fontSize":"large"} -->
-				<h3 class="wp-block-heading has-large-font-size"><?php echo esc_html__( 'مكوّنات واضحة وموثّقة', 'talab-mubasher' ); ?></h3>
+				<h3 class="wp-block-heading has-large-font-size"><?php echo esc_html__( 'Clear, documented ingredients', 'talab-mubasher' ); ?></h3>
 				<!-- /wp:heading -->
 				<!-- wp:paragraph {"textColor":"muted","fontSize":"small"} -->
-				<p class="has-muted-color has-text-color has-small-font-size"><?php echo esc_html__( 'يجمع بين الهيالورونيك وخلاصة الشاي الأخضر والبانثينول بنسبة متوازنة ومكتوبة بالكامل على العبوة.', 'talab-mubasher' ); ?></p>
+				<p class="has-muted-color has-text-color has-small-font-size"><?php echo esc_html__( 'Combines hyaluronic acid, green tea extract and panthenol in a balanced ratio that is fully listed on the bottle.', 'talab-mubasher' ); ?></p>
 				<!-- /wp:paragraph -->
 			</div>
 			<!-- /wp:group -->
@@ -61,16 +61,16 @@
 
 		<!-- wp:column -->
 		<div class="wp-block-column">
-			<!-- wp:group {"backgroundColor":"surface","style":{"border":{"color":"var:preset|color|border","width":"1px","radius":"16px"},"spacing":{"padding":{"top":"var:preset|spacing|40","right":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40"}}},"layout":{"type":"constrained"}} -->
-			<div class="wp-block-group has-border-color has-surface-background-color has-background" style="border-color:var(--wp--preset--color--border);border-width:1px;border-radius:16px;padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--40)">
+			<!-- wp:group {"backgroundColor":"surface","style":{"border":{"color":"var:preset|color|outline","width":"1px","radius":"16px"},"spacing":{"padding":{"top":"var:preset|spacing|40","right":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40"}}},"layout":{"type":"constrained"}} -->
+			<div class="wp-block-group has-border-color has-surface-background-color has-background" style="border-color:var(--wp--preset--color--outline);border-width:1px;border-radius:16px;padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--40)">
 				<!-- wp:paragraph {"className":"is-style-badge-soft","fontSize":"small"} -->
 				<p class="is-style-badge-soft has-small-font-size">03</p>
 				<!-- /wp:paragraph -->
 				<!-- wp:heading {"level":3,"fontSize":"large"} -->
-				<h3 class="wp-block-heading has-large-font-size"><?php echo esc_html__( 'سعر مباشر وباقات أوفر', 'talab-mubasher' ); ?></h3>
+				<h3 class="wp-block-heading has-large-font-size"><?php echo esc_html__( 'Direct price and better-value bundles', 'talab-mubasher' ); ?></h3>
 				<!-- /wp:heading -->
 				<!-- wp:paragraph {"textColor":"muted","fontSize":"small"} -->
-				<p class="has-muted-color has-text-color has-small-font-size"><?php echo esc_html__( 'تشتري من المتجر مباشرة بسعر أقل من الصيدليات، مع خصم إضافي وشحن مجاني على باقتي القطعتين والثلاث قطع.', 'talab-mubasher' ); ?></p>
+				<p class="has-muted-color has-text-color has-small-font-size"><?php echo esc_html__( 'Buy directly from the store for less than at pharmacies, with an extra discount and free shipping on the two-piece and three-piece bundles.', 'talab-mubasher' ); ?></p>
 				<!-- /wp:paragraph -->
 			</div>
 			<!-- /wp:group -->
@@ -79,16 +79,16 @@
 
 		<!-- wp:column -->
 		<div class="wp-block-column">
-			<!-- wp:group {"backgroundColor":"surface","style":{"border":{"color":"var:preset|color|border","width":"1px","radius":"16px"},"spacing":{"padding":{"top":"var:preset|spacing|40","right":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40"}}},"layout":{"type":"constrained"}} -->
-			<div class="wp-block-group has-border-color has-surface-background-color has-background" style="border-color:var(--wp--preset--color--border);border-width:1px;border-radius:16px;padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--40)">
+			<!-- wp:group {"backgroundColor":"surface","style":{"border":{"color":"var:preset|color|outline","width":"1px","radius":"16px"},"spacing":{"padding":{"top":"var:preset|spacing|40","right":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40"}}},"layout":{"type":"constrained"}} -->
+			<div class="wp-block-group has-border-color has-surface-background-color has-background" style="border-color:var(--wp--preset--color--outline);border-width:1px;border-radius:16px;padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--40)">
 				<!-- wp:paragraph {"className":"is-style-badge-soft","fontSize":"small"} -->
 				<p class="is-style-badge-soft has-small-font-size">04</p>
 				<!-- /wp:paragraph -->
 				<!-- wp:heading {"level":3,"fontSize":"large"} -->
-				<h3 class="wp-block-heading has-large-font-size"><?php echo esc_html__( 'تغليف محكم وتأكيد قبل الشحن', 'talab-mubasher' ); ?></h3>
+				<h3 class="wp-block-heading has-large-font-size"><?php echo esc_html__( 'Secure packaging and confirmation before shipping', 'talab-mubasher' ); ?></h3>
 				<!-- /wp:heading -->
 				<!-- wp:paragraph {"textColor":"muted","fontSize":"small"} -->
-				<p class="has-muted-color has-text-color has-small-font-size"><?php echo esc_html__( 'تصل العبوة داخل تغليف واقٍ من الصدمات، ويتصل بك فريقنا لتأكيد العنوان قبل تسليمها لشركة الشحن.', 'talab-mubasher' ); ?></p>
+				<p class="has-muted-color has-text-color has-small-font-size"><?php echo esc_html__( 'The bottle arrives in shock-resistant packaging, and our team calls you to confirm the address before handing it to the shipping company.', 'talab-mubasher' ); ?></p>
 				<!-- /wp:paragraph -->
 			</div>
 			<!-- /wp:group -->

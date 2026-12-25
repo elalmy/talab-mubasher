@@ -53,18 +53,33 @@ if ( ! function_exists( 'talab_mubasher_setup' ) ) {
 		add_theme_support(
 			'starter-content',
 			array(
-				'posts' => array(
+				'posts'   => array(
+					'front'    => array(
+						'post_type'    => 'page',
+						'post_title'   => __( 'Home', 'talab-mubasher' ),
+						'template'     => 'page-storefront',
+						'post_content' => '<!-- wp:pattern {"slug":"talab-mubasher/page-storefront"} /-->',
+					),
+					'blog'     => array(
+						'post_type'  => 'page',
+						'post_title' => __( 'Blog', 'talab-mubasher' ),
+					),
 					'policies' => array(
 						'post_type'    => 'page',
-						'post_title'   => __( 'سياسات الشحن والاستبدال', 'talab-mubasher' ),
+						'post_title'   => __( 'Shipping and returns policies', 'talab-mubasher' ),
 						'post_content' => '<!-- wp:pattern {"slug":"talab-mubasher/store-policies"} /-->',
 					),
 					'landing'  => array(
 						'post_type'    => 'page',
-						'post_title'   => __( 'عرض السيروم اليومي', 'talab-mubasher' ),
+						'post_title'   => __( 'Daily serum offer', 'talab-mubasher' ),
 						'template'     => 'page-landing-product',
 						'post_content' => '<!-- wp:pattern {"slug":"talab-mubasher/page-landing-beauty"} /-->',
 					),
+				),
+				'options' => array(
+					'show_on_front'  => 'page',
+					'page_on_front'  => '{{front}}',
+					'page_for_posts' => '{{blog}}',
 				),
 			)
 		);
@@ -114,8 +129,8 @@ if ( ! function_exists( 'talab_mubasher_enqueue_assets' ) ) {
 			'talab-mubasher-marquee',
 			'talabMubasherMarquee',
 			array(
-				'pause' => __( 'إيقاف حركة شريط الإعلانات', 'talab-mubasher' ),
-				'play'  => __( 'تشغيل حركة شريط الإعلانات', 'talab-mubasher' ),
+				'pause' => __( 'Pause the announcement bar', 'talab-mubasher' ),
+				'play'  => __( 'Play the announcement bar', 'talab-mubasher' ),
 			)
 		);
 
@@ -190,7 +205,7 @@ if ( ! function_exists( 'talab_mubasher_register_block_styles' ) ) {
 			'core/button',
 			array(
 				'name'  => 'cta-pulse',
-				'label' => __( 'زر طلب بارز', 'talab-mubasher' ),
+				'label' => __( 'Prominent order button', 'talab-mubasher' ),
 			)
 		);
 
@@ -198,7 +213,7 @@ if ( ! function_exists( 'talab_mubasher_register_block_styles' ) ) {
 			'core/group',
 			array(
 				'name'  => 'marquee',
-				'label' => __( 'شريط إعلانات متحرك', 'talab-mubasher' ),
+				'label' => __( 'Moving announcement bar', 'talab-mubasher' ),
 			)
 		);
 
@@ -206,7 +221,7 @@ if ( ! function_exists( 'talab_mubasher_register_block_styles' ) ) {
 			'core/group',
 			array(
 				'name'  => 'bundle-featured',
-				'label' => __( 'بطاقة باقة مميزة', 'talab-mubasher' ),
+				'label' => __( 'Featured bundle card', 'talab-mubasher' ),
 			)
 		);
 
@@ -214,7 +229,7 @@ if ( ! function_exists( 'talab_mubasher_register_block_styles' ) ) {
 			'core/group',
 			array(
 				'name'  => 'wa-review',
-				'label' => __( 'بطاقة رأي عميل', 'talab-mubasher' ),
+				'label' => __( 'Customer review card', 'talab-mubasher' ),
 			)
 		);
 
@@ -222,7 +237,7 @@ if ( ! function_exists( 'talab_mubasher_register_block_styles' ) ) {
 			'core/paragraph',
 			array(
 				'name'  => 'badge-sale',
-				'label' => __( 'شارة خصم', 'talab-mubasher' ),
+				'label' => __( 'Sale badge', 'talab-mubasher' ),
 			)
 		);
 
@@ -230,7 +245,7 @@ if ( ! function_exists( 'talab_mubasher_register_block_styles' ) ) {
 			'core/paragraph',
 			array(
 				'name'  => 'badge-soft',
-				'label' => __( 'شارة تمييز ناعمة', 'talab-mubasher' ),
+				'label' => __( 'Soft highlight badge', 'talab-mubasher' ),
 			)
 		);
 
@@ -238,7 +253,7 @@ if ( ! function_exists( 'talab_mubasher_register_block_styles' ) ) {
 			'core/paragraph',
 			array(
 				'name'  => 'price-compare',
-				'label' => __( 'سعر قديم مشطوب', 'talab-mubasher' ),
+				'label' => __( 'Old price (struck through)', 'talab-mubasher' ),
 			)
 		);
 
@@ -246,7 +261,7 @@ if ( ! function_exists( 'talab_mubasher_register_block_styles' ) ) {
 			'core/list',
 			array(
 				'name'  => 'check-list',
-				'label' => __( 'قائمة مميزات بعلامة صح', 'talab-mubasher' ),
+				'label' => __( 'Checkmark feature list', 'talab-mubasher' ),
 			)
 		);
 
@@ -254,7 +269,7 @@ if ( ! function_exists( 'talab_mubasher_register_block_styles' ) ) {
 			'core/image',
 			array(
 				'name'  => 'product-card',
-				'label' => __( 'إطار منتج منسّق', 'talab-mubasher' ),
+				'label' => __( 'Styled product frame', 'talab-mubasher' ),
 			)
 		);
 	}
@@ -263,7 +278,7 @@ add_action( 'init', 'talab_mubasher_register_block_styles' );
 
 if ( ! function_exists( 'talab_mubasher_register_pattern_categories' ) ) {
 	/**
-	 * Registers Arabic block pattern categories for Talab Mubasher.
+	 * Registers the block pattern categories for Talab Mubasher.
 	 *
 	 * @since 1.0.0
 	 */
@@ -271,29 +286,66 @@ if ( ! function_exists( 'talab_mubasher_register_pattern_categories' ) ) {
 		register_block_pattern_category(
 			'talab-mubasher-landing',
 			array(
-				'label'       => __( 'طلب مباشر: صفحات هبوط كاملة', 'talab-mubasher' ),
-				'description' => __( 'قوالب صفحات هبوط كاملة لمنتج واحد جاهزة للتعديل بضغطة واحدة.', 'talab-mubasher' ),
+				'label'       => __( 'Talab Mubasher: Full landing pages', 'talab-mubasher' ),
+				'description' => __( 'Complete single-product landing pages, ready to edit in one click.', 'talab-mubasher' ),
 			)
 		);
 
 		register_block_pattern_category(
 			'talab-mubasher-conversion',
 			array(
-				'label'       => __( 'طلب مباشر: أقسام التحويل والبيع', 'talab-mubasher' ),
-				'description' => __( 'أقسام جاهزة لزيادة المبيعات: باقات الكميات، شارات الثقة، آراء العملاء، والأسئلة الشائعة.', 'talab-mubasher' ),
+				'label'       => __( 'Talab Mubasher: Conversion and sales sections', 'talab-mubasher' ),
+				'description' => __( 'Ready-made sections that support sales: quantity bundles, trust badges, customer reviews and FAQs.', 'talab-mubasher' ),
 			)
 		);
 
 		register_block_pattern_category(
 			'talab-mubasher-store',
 			array(
-				'label'       => __( 'طلب مباشر: المتجر والسياسات', 'talab-mubasher' ),
-				'description' => __( 'أقسام المتجر، شريط الإعلانات، صفحة تأكيد الطلب، وصفحات السياسات.', 'talab-mubasher' ),
+				'label'       => __( 'Talab Mubasher: Store and policies', 'talab-mubasher' ),
+				'description' => __( 'Store sections, announcement bar, order confirmation page and policy pages.', 'talab-mubasher' ),
 			)
 		);
 	}
 }
 add_action( 'init', 'talab_mubasher_register_pattern_categories' );
+
+if ( ! function_exists( 'talab_mubasher_hide_woocommerce_templates' ) ) {
+	/**
+	 * Hides the WooCommerce-only templates while WooCommerce is inactive, so the
+	 * Site Editor never lists templates made of unregistered blocks.
+	 *
+	 * @since 1.0.2
+	 *
+	 * @param WP_Block_Template[] $templates     Templates found for the query.
+	 * @param array               $query         Template query arguments.
+	 * @param string              $template_type Template post type.
+	 * @return WP_Block_Template[] Filtered templates.
+	 */
+	function talab_mubasher_hide_woocommerce_templates( $templates, $query, $template_type ) {
+		if ( 'wp_template' !== $template_type || class_exists( 'WooCommerce' ) ) {
+			return $templates;
+		}
+
+		$woocommerce_templates = array(
+			'archive-product',
+			'single-product',
+			'taxonomy-product_cat',
+			'product-search-results',
+			'order-confirmation',
+		);
+
+		return array_values(
+			array_filter(
+				$templates,
+				static function ( $template ) use ( $woocommerce_templates ) {
+					return ! in_array( $template->slug, $woocommerce_templates, true );
+				}
+			)
+		);
+	}
+}
+add_filter( 'get_block_templates', 'talab_mubasher_hide_woocommerce_templates', 10, 3 );
 
 if ( ! function_exists( 'talab_mubasher_render_sticky_buy_bar' ) ) {
 	/**
@@ -320,7 +372,7 @@ if ( ! function_exists( 'talab_mubasher_render_sticky_buy_bar' ) ) {
 					<span class="tm-sticky-buy-bar__price"><?php echo wp_kses_post( $product->get_price_html() ); ?></span>
 				</div>
 				<button type="button" class="tm-sticky-buy-bar__btn" data-tm-scroll-buy tabindex="-1">
-					<?php echo esc_html__( 'اطلب الآن', 'talab-mubasher' ); ?>
+					<?php echo esc_html__( 'Order now', 'talab-mubasher' ); ?>
 				</button>
 			</div>
 		</div>

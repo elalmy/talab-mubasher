@@ -1,69 +1,83 @@
 === Talab Mubasher ===
 Contributors: elalmy111
 Requires at least: 6.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-قالب بلوكات عربي أصيل (FSE) لمتاجر الدفع عند الاستلام وصفحات هبوط المنتج الواحد على WooCommerce.
+A lightweight, RTL-first block theme for cash on delivery stores and single-product landing pages on WooCommerce. Arabic translation included.
 
 == Description ==
 
-**طلب مباشر (Talab Mubasher)** هو قالب بلوكات عربي حديث (Full Site Editing) مصمّم لمتاجر الدفع عند الاستلام (COD) وصفحات هبوط المنتج الواحد على WooCommerce، طوّره [أحمد عبد الحميد](https://ahmed-abdelhamed.com/).
+**Talab Mubasher** ("direct order" in Arabic) is a Full Site Editing block theme for cash on delivery (COD) stores and single-product landing pages on WooCommerce, developed by [Ahmed Abdelhamed](https://ahmed-abdelhamed.com/).
 
-بُني القالب من الصفر بالاتجاه من اليمين إلى اليسار (RTL) وبخواص CSS منطقية ليعمل بسرعة عالية على الهواتف المحمولة دون الحاجة إلى بُناة صفحات ثقيلة، مع الالتزام بمعايير WordPress الحديثة (`theme.json` الإصدار الثالث) والتحميل الانتقائي لملفات CSS لكل بلوك.
+It is designed right-to-left first, with logical CSS properties, so it works in both RTL and LTR languages. The original texts are in English and a complete Arabic translation is bundled: on a site set to Arabic, the whole theme is shown in Arabic. It uses `theme.json` version 3 and loads block CSS only when a block is used.
 
-للاطّلاع على الشرح المصوّر، وأمثلة الصفحات الجاهزة، ودليل التخصيص الكامل، يمكنك زيارة [الصفحة الرسمية لقالب طلب مباشر](https://ahmed-abdelhamed.com/talab-mubasher/).
+For a visual walkthrough and examples, visit the [Talab Mubasher page](https://ahmed-abdelhamed.com/talab-mubasher/).
 
-= أبرز المميزات =
+= Main features =
 
-* **4 قوالب صفحات كاملة بضغطة واحدة (Starter Page Patterns):** التجميل والعناية، الإلكترونيات والأجهزة، الأزياء والملابس (مع دليل مقاسات من M إلى 3XL)، وقالب مقال تسويقي (Advertorial) لحملات السوشيال ميديا.
-* **قوالب مخصّصة خالية من التشتيت:** قالب صفحة هبوط لمنتج واحد، وقالب إتمام طلب (`page-checkout`) قابل للاختيار لأي صفحة عربية، وقالب تأكيد الطلب (`order-confirmation`) لتقليل المرتجعات، وقوالب بلوكات WooCommerce القابلة للتعديل الكامل في محرر الموقع (تعرض منتجاتك الحقيقية تلقائيًا عند نشرها).
-* **مكتبة أنماط عربية جاهزة للتحويل (17 نمطًا ظاهرًا + 9 أجزاء مدمجة):** بطل المنتج الواحد، باقات الكميات، شارات الثقة العربية بأيقونات SVG محلية تستخدم CSS Mask لتتكيّف تلقائيًا مع الألوان الفاتحة والداكنة والمخصّصة، مقارنة مزايا المتجر، نماذج آراء العملاء، الأسئلة الشائعة ببلوك `core/details`، صندوق الطلب المباشر، صفحة تأكيد الطلب، وصفحة سياسات المتجر.
-* **أدوات تنسيق بصرية داخل المحرر (Block Styles):** شارة الخصم، شارة التمييز، السعر القديم المشطوب، بطاقة الباقة المميزة، بطاقة رأي العميل، وقائمة علامات الصح — كلها متاحة بضغطة من الشريط الجانبي دون كتابة CSS.
-* **6 تنسيقات ألوان و3 خطوط عربية مدمجة محليًا:** الأخضر التجاري (الافتراضي)، تجميل ناعم، داكن فخم، تقني أزرق، ترابي دافئ، وأحمر عروض (متوافقة جميعها مع معيار تباين WCAG AA في النصوص والشارات)، مع خطوط `Cairo` و`Tajawal` و`IBM Plex Sans Arabic` بصيغة WOFF2 محليًا دون طلبات خارجية.
-* **شريط شراء ثابت للموبايل فقط (Sticky Buy Bar):** يظهر على الهواتف والأجهزة اللوحية في صفحات منتجات WooCommerce بعد تجاوز زر الشراء الأساسي، مع مراعاة حواف الأمان في أجهزة iOS (`env(safe-area-inset-bottom)`) والتنقل بلوحة المفاتيح (`inert` و`tabindex`).
-* **شريط إعلانات متحرك متوافق مع إتاحة الوصول (WCAG 2.2.2):** يتوقف عند التمرير بالماوس أو التركيز بلوحة المفاتيح، ويوفر زر إيقاف/تشغيل واضح، مع إخفاء المسار المكرر عن قارئات الشاشة تلقائيًا واحترام `prefers-reduced-motion`.
-* **صفحة دليل بدء سريعة اختيارية:** متاحة تحت **المظهر ← طلب مباشر** بروابط مباشرة لمحرر الموقع والألوان والصفحات دون أي إعادة توجيه تلقائي أو إشعارات مزعجة.
+* **5 full page patterns:** store front page, beauty and care, electronics, fashion (with a size guide from M to 3XL), and an advertorial for social media campaigns.
+* **Focused templates:** store front page, single product landing page without menus, distraction-free checkout page, advertorial, and editable WooCommerce templates including the order confirmation page.
+* **Pattern library (18 visible patterns and 9 structural ones):** single product hero, quantity bundles, trust badges, comparison, customer reviews, FAQ with the `core/details` block, direct order box, order confirmation and store policies.
+* **Block styles:** sale badge, soft badge, struck-through price, featured bundle card, customer review card, checkmark list and more.
+* **6 color schemes and 3 locally hosted Arabic fonts:** Cairo, Tajawal and IBM Plex Sans Arabic in WOFF2 format, with no external requests.
+* **Mobile sticky buy bar** on WooCommerce product pages, with keyboard support.
+* **Accessible announcement bar:** pauses on hover and focus, has a pause button, and respects `prefers-reduced-motion`.
+* **Optional quick-start page** under Appearance > Talab Mubasher, with no redirects or admin notices.
 
-= ملاحظة مهمة قبل إطلاق متجرك =
+= Before you launch your store =
 
-* الأسعار وآراء العملاء ونصوص السياسات داخل الأنماط الجاهزة هي **محتوى تجريبي توضيحي فقط** — احرص على تعديلها ببيانات متجرك الفعلية قبل النشر.
-* التزامًا بمعايير WordPress.org (Theme Territory)، لا يضمّن القالب نموذج طلب مخصّصًا في الكود؛ يربط قسم «صندوق الطلب المباشر» (`#order-now`) تلقائيًا بصفحة الدفع في WooCommerce، كما يمكنك إدراج بلوك `WooCommerce Checkout` أو شورت كود أي إضافة دفع عند الاستلام (COD Form) بداخله مباشرةً من محرر الموقع.
+* Prices, customer reviews and policy texts in the patterns are **demo content**. Replace them with your real store details before publishing.
+* The theme does not include an order form. The "Direct order box" links to the WooCommerce checkout page when it exists, and you can add the WooCommerce Checkout block or the shortcode of any cash on delivery plugin to it.
 
 == Installation ==
 
-1. من لوحة تحكم WordPress، انتقل إلى **المظهر ← قوالب ← أضف جديدًا**.
-2. ابحث عن **Talab Mubasher** أو ارفع ملف `talab-mubasher.zip`.
-3. اضغط **تثبيت** ثم **تفعيل**.
-4. افتح **المظهر ← طلب مباشر** للوصول السريع إلى محرر الموقع وتنسيقات الألوان والخطوط العربية.
-5. لإنشاء صفحة هبوط لمنتج واحد، أنشئ صفحة جديدة، اختر أحد قوالب **«طلب مباشر: صفحات هبوط كاملة»**، وحدّد قالب الصفحة **«صفحة هبوط لمنتج واحد (بدون قوائم)»**.
+1. Go to Appearance > Themes > Add New Theme.
+2. Search for **Talab Mubasher** or upload `talab-mubasher.zip`.
+3. Click **Install**, then **Activate**.
+4. Open Appearance > Talab Mubasher for quick links to the Site Editor, colors and fonts.
 
 == Frequently Asked Questions ==
 
-= هل يعمل القالب بدون تثبيت WooCommerce؟ =
-نعم. يعمل القالب بشكل كامل للمدونات وصفحات الهبوط دون أي أخطاء، وعند تثبيت WooCommerce ونشر منتجاتك تُفعّل تلقائيًا قوالب المنتجات والمتجر والسلة والدفع وتأكيد الطلب وعرض منتجاتك الفعلية في الصفحة الرئيسية وشريط الطلب الثابت على الموبايل.
+= How do I set up the store front page? =
+Add a new page, choose the pattern "Full page: Store front page", and select the template "Store front page (full header and footer)". Then select that page under Settings > Reading > Your homepage displays > A static page.
 
-= كيف أضيف نموذج الدفع عند الاستلام داخل صندوق الطلب؟ =
-افتح الصفحة في المحرر، اضغط داخل «صندوق الطلب المباشر» (`#order-now`) وأضف بلوك `WooCommerce Checkout` أو بلوك Shortcode الخاص بإضافة نموذج الدفع عند الاستلام التي تستخدمها؛ الصندوق منسّق مسبقًا لاستيعاب حقول النماذج العربية بشكل متجاوب.
+= How do I create a single-product landing page? =
+Add a new page, choose one of the patterns in the category "Talab Mubasher: Full landing pages", and select the template "Single product landing page (no menus)".
 
-= هل يحتاج القالب إلى بُناة صفحات خارجية؟ =
-لا. جميع قوالب صفحات الهبوط والباقات والأسئلة الشائعة مبنية ببلوكات WordPress الأصلية للحفاظ على سرعة التحميل.
+= Does the theme work without WooCommerce? =
+Yes. Blog and landing pages work without it. The WooCommerce templates are hidden in the Site Editor until WooCommerce is active.
 
-= هل الخطوط العربية تُحمّل من خوادم خارجية؟ =
-لا. جميع ملفات الخطوط (`Cairo` و`Tajawal` و`IBM Plex Sans Arabic`) مدمجة محليًا داخل مجلد `assets/fonts/` بصيغة WOFF2.
+= How do I change the footer links? =
+The quick links in the footer are a Navigation block. Open the footer in the Site Editor and choose the menu you want. The policies column lists your published privacy policy page, the WooCommerce terms and refund pages, and a page with the slug `policies` if you have one.
+
+= How do I add a cash on delivery form to the order box? =
+Open the page in the editor, click inside the "Direct order box" and add the WooCommerce Checkout block or the Shortcode block of your cash on delivery plugin.
+
+= Are the fonts loaded from external servers? =
+No. All font files are in `assets/fonts/`.
 
 == Changelog ==
 
+= 1.0.2 =
+* Fixed seven Image blocks that failed block validation in patterns.
+* Renamed the palette color slug `border` to `outline`, so text inside bordered blocks keeps its readable color.
+* Replaced `front-page.html` with a selectable "Store front page" template and a full page pattern, so Settings > Reading is respected.
+* The WooCommerce templates are hidden while WooCommerce is inactive.
+* Original strings are now in English, with a bundled Arabic translation.
+* Added the SIL Open Font License text and copyright notice of each font.
+* The footer uses a Navigation block, and links to policy, shop and checkout pages are only printed when those pages exist.
+* Removed unused icon files and updated the "Tested up to" version.
+
 = 1.0.1 =
-* إضافة ترويسة `Stable tag` إلى ملف readme.txt.
-* تسجيل دعم `custom-logo` و`post-thumbnails` و`custom-colors` صراحةً في functions.php بما يتوافق مع وسوم القالب.
+* Added the `Stable tag` header to readme.txt.
+* Declared support for `custom-logo`, `post-thumbnails` and `custom-colors` in functions.php.
 
 = 1.0.0 =
-* الإصدار الأول من قالب طلب مباشر (Talab Mubasher).
-* يضم 17 قالبًا كاملًا (تشمل قوالب بلوكات WooCommerce وتأكيد الطلب والأرشيف) و5 أجزاء قوالب (Template Parts) و26 نمطًا عربيًا (17 نمطًا ظاهرًا + 9 أنماط هيكلية مخفية) و6 تنسيقات ألوان و3 إعدادات خطوط عربية محلية و4 أنماط أقسام و9 أنماط بلوكات بصرية وصفحة دليل بدء سريعة تحت المظهر.
+* Initial release.
 
 == Copyright ==
 
@@ -78,20 +92,26 @@ All bundled fonts, icons, and demonstration images are licensed under GPL-compat
 
 * **Cairo Font**
   * Author: Mohamed Gaber (Gartype)
+  * Copyright 2009 The Cairo Project Authors (https://github.com/Gue3bara/Cairo)
   * Source: https://fonts.google.com/specimen/Cairo
   * License: SIL Open Font License, Version 1.1 (https://openfontlicense.org/)
+  * License text: assets/fonts/OFL-cairo.txt
 
 * **Tajawal Font**
   * Author: Boutros International
+  * Copyright 2018 Boutros International. (http://www.boutrosfonts.com)
   * Source: https://fonts.google.com/specimen/Tajawal
   * License: SIL Open Font License, Version 1.1 (https://openfontlicense.org/)
+  * License text: assets/fonts/OFL-tajawal.txt
 
 * **IBM Plex Sans Arabic Font**
   * Author: Mike Abbink, Bold Monday, IBM Corp.
+  * Copyright © 2017 IBM Corp. with Reserved Font Name "Plex"
   * Source: https://fonts.google.com/specimen/IBM+Plex+Sans+Arabic
   * License: SIL Open Font License, Version 1.1 (https://openfontlicense.org/)
+  * License text: assets/fonts/OFL-ibm-plex-sans-arabic.txt
 
-* **Trust Badge SVG Icons (`assets/icons/cod.svg`, `inspection.svg`, `shipping.svg`, `returns.svg`, `guarantee.svg`)**
+* **Trust badge icons (inline SVG data URIs in `style.css`)**
   * Author: Ahmed Abdelhamed (hand-authored SVG paths created specifically for Talab Mubasher)
   * License: GNU General Public License v2 or later (GPL-2.0-or-later)
 

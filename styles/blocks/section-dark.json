@@ -2,7 +2,7 @@
 	"$schema": "https://schemas.wp.org/trunk/theme.json",
 	"version": 3,
 	"slug": "section-dark",
-	"title": "قسم داكن بارز",
+	"title": "Prominent dark section",
 	"blockTypes": [ "core/group", "core/columns", "core/column" ],
 	"styles": {
 		"color": {

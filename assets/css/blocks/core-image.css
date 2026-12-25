@@ -2,7 +2,7 @@
 .wp-block-image.is-style-product-card {
 	overflow: hidden;
 	border-radius: 16px;
-	border: 1px solid var(--wp--preset--color--border);
+	border: 1px solid var(--wp--preset--color--outline);
 	background-color: var(--wp--preset--color--surface);
 	margin: 0;
 }
